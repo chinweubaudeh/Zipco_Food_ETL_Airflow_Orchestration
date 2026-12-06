@@ -1,0 +1,1001 @@
+TransactionID,Date,ProductID,CustomerID,StaffID,Quantity,StoreLocation,PaymentType,PromotionApplied,Weather,Temperature,StaffPerformanceRating,CustomerFeedback,DeliveryTime_min,OrderType,DayOfWeek,TotalSales
+0,2023-01-01 00:00:00,0,0,0,2,South,Cash,True,Rainy,20.65491393,Poor,Neutral,30,In Store,Sunday,25.0646083
+1,2023-01-01 01:00:00,1,1,1,1,South,Cash,False,Rainy,23.54949697,Average,Positive,33,In Store,Sunday,7.083069896
+2,2023-01-01 02:00:00,2,2,2,5,North,Cash,True,Rainy,3.039,Excellent,unknown,43,Phone Order,Sunday,33.6803205
+3,2023-01-01 03:00:00,3,3,3,2,North,Cash,False,Cloudy,20.13748325,Poor,Positive,32,Online Order,Sunday,14.62964696
+4,2023-01-01 04:00:00,4,4,4,1,East,Credit Card,True,Cloudy,23.02098654,Good,Neutral,58,In Store,Sunday,7.57772722
+5,2023-01-01 05:00:00,5,5,5,2,West,Cash,True,Rainy,3.039,Poor,Neutral,30,Phone Order,Sunday,29.13631278
+6,2023-01-01 06:00:00,6,6,6,3,North,Credit Card,False,Cloudy,29.2010277,Excellent,unknown,15,In Store,Sunday,48.34415626
+7,2023-01-01 07:00:00,7,7,7,5,West,Online,False,Sunny,3.039,Average,Positive,16,Online Order,Sunday,64.74936422
+8,2023-01-01 08:00:00,8,8,8,4,East,Cash,True,Rainy,3.039,Poor,Neutral,29,Phone Order,Sunday,69.74106395
+9,2023-01-01 09:00:00,9,9,9,2,West,Credit Card,False,Rainy,20.42287011,Average,Neutral,53,In Store,Sunday,39.7378968
+10,2023-01-01 10:00:00,10,10,10,3,South,Online,False,Cloudy,3.039,Good,Neutral,42,In Store,Sunday,51.90056831
+11,2023-01-01 11:00:00,11,11,11,4,West,Online,False,Rainy,33.22228729,Poor,Positive,15,In Store,Sunday,61.69294242
+12,2023-01-01 12:00:00,12,12,12,4,East,Online,True,Sunny,26.23870481,Poor,Positive,19,Online Order,Sunday,51.94956197
+13,2023-01-01 13:00:00,13,13,13,2,East,Credit Card,False,Cloudy,30.80500054,Good,Negative,56,Phone Order,Sunday,23.46559215
+14,2023-01-01 14:00:00,14,14,14,1,East,Cash,False,Cloudy,33.77427553,Good,Positive,36,Phone Order,Sunday,6.265885708
+15,2023-01-01 15:00:00,15,15,15,2,West,Cash,True,Rainy,26.12060692,Good,Neutral,50,Phone Order,Sunday,21.98106245
+16,2023-01-01 16:00:00,16,16,16,3,South,Credit Card,False,Rainy,22.86916057,Excellent,Negative,27,In Store,Sunday,55.95605866
+17,2023-01-01 17:00:00,17,17,17,4,North,Cash,False,Rainy,27.75676896,Excellent,Positive,15,Phone Order,Sunday,68.48135779
+18,2023-01-01 18:00:00,18,18,18,2,South,Credit Card,True,Cloudy,33.62125531,Poor,Positive,30,In Store,Sunday,16.48154095
+19,2023-01-01 19:00:00,19,19,19,1,West,Cash,True,Rainy,32.06561621,Poor,Positive,55,Online Order,Sunday,11.99911677
+20,2023-01-01 20:00:00,20,20,20,2,West,Online,False,Sunny,20.98744765,Poor,Positive,36,Phone Order,Sunday,34.50169608
+21,2023-01-01 21:00:00,21,21,21,5,North,Cash,False,Rainy,30.388592,Average,unknown,46,In Store,Sunday,30.05384161
+22,2023-01-01 22:00:00,22,22,22,1,West,Credit Card,True,Rainy,28.57846284,Good,Positive,30,Phone Order,Sunday,10.81088879
+23,2023-01-01 23:00:00,23,23,23,3,East,Credit Card,True,Cloudy,33.61194765,Poor,Neutral,29,Phone Order,Sunday,53.33285566
+24,2023-02-01 00:00:00,24,24,24,4,East,Online,False,Rainy,21.83722125,Good,Neutral,56,Online Order,Monday,44.23387185
+25,2023-02-01 01:00:00,25,25,25,2,East,Credit Card,False,Cloudy,28.0105417,Excellent,Neutral,26,Phone Order,Monday,12.32843934
+26,2023-02-01 02:00:00,26,26,26,1,East,Cash,False,Rainy,33.1919404,Good,unknown,15,Online Order,Monday,13.13801553
+27,2023-02-01 03:00:00,27,27,27,5,East,Cash,True,Sunny,26.1503568,Average,unknown,31,Phone Order,Monday,89.63068712
+28,2023-02-01 04:00:00,28,28,28,1,West,Online,False,Sunny,27.22992377,Average,Positive,55,Phone Order,Monday,13.85428314
+29,2023-02-01 05:00:00,29,29,29,5,North,Credit Card,True,Cloudy,21.05691017,Good,Negative,42,Phone Order,Monday,41.97093312
+30,2023-02-01 06:00:00,30,30,30,3,North,Online,True,Cloudy,24.17215461,Average,Positive,21,Phone Order,Monday,32.29078291
+31,2023-02-01 07:00:00,31,31,31,4,East,Cash,True,Rainy,3.039,Average,Neutral,23,Phone Order,Monday,47.00740167
+32,2023-02-01 08:00:00,32,32,32,3,West,Online,False,Rainy,34.17683673,Excellent,Positive,36,Phone Order,Monday,41.06698592
+33,2023-02-01 09:00:00,33,33,33,2,South,Credit Card,False,Sunny,24.24001041,Poor,Negative,40,Online Order,Monday,32.78053077
+34,2023-02-01 10:00:00,34,34,34,1,South,Online,False,Rainy,26.91303103,Average,Negative,26,Online Order,Monday,6.483104265
+35,2023-02-01 11:00:00,35,35,35,5,West,Credit Card,True,Sunny,30.06956635,Poor,Positive,21,In Store,Monday,91.72390248
+36,2023-02-01 12:00:00,36,36,36,5,East,Credit Card,False,Cloudy,3.039,Good,Positive,29,Phone Order,Monday,25.92322773
+37,2023-02-01 13:00:00,37,37,37,1,North,Cash,True,Rainy,27.29663581,Good,Positive,52,Online Order,Monday,10.55078502
+38,2023-02-01 14:00:00,38,38,38,1,West,Cash,True,Cloudy,31.07808559,Average,Negative,35,Phone Order,Monday,5.41130465
+39,2023-02-01 15:00:00,39,39,39,2,South,Cash,True,Rainy,33.0028282,Good,Neutral,28,Phone Order,Monday,21.78922676
+40,2023-02-01 16:00:00,40,40,40,3,South,Credit Card,True,Sunny,29.39388912,Excellent,unknown,16,Online Order,Monday,38.66156695
+41,2023-02-01 17:00:00,41,41,41,5,South,Online,True,Cloudy,30.03580273,Average,Neutral,22,Phone Order,Monday,63.37610399
+42,2023-02-01 18:00:00,42,42,42,2,East,Credit Card,True,Cloudy,3.039,Average,Negative,59,Online Order,Monday,14.96885041
+43,2023-02-01 19:00:00,43,43,43,3,South,Cash,False,Rainy,34.18664746,Average,Positive,20,Online Order,Monday,44.05832295
+44,2023-02-01 20:00:00,44,44,44,2,West,Cash,True,Cloudy,21.98861116,Good,Positive,51,In Store,Monday,11.34335352
+45,2023-02-01 21:00:00,45,45,45,5,West,Online,False,Sunny,3.039,Good,Negative,51,In Store,Monday,82.14301151
+46,2023-02-01 22:00:00,46,46,46,1,South,Cash,True,Cloudy,23.97224483,Average,Positive,47,In Store,Monday,19.19966651
+47,2023-02-01 23:00:00,47,47,47,1,West,Cash,False,Cloudy,34.00389716,Poor,Neutral,55,In Store,Monday,10.09653241
+48,2023-03-01 00:00:00,48,48,48,3,South,Cash,False,Rainy,30.79939309,Good,Negative,20,Phone Order,Tuesday,38.27577218
+49,2023-03-01 01:00:00,49,49,49,4,South,Online,False,Cloudy,31.30720569,Good,Negative,40,Phone Order,Tuesday,42.73461668
+50,2023-03-01 02:00:00,50,50,50,3,North,Credit Card,False,Rainy,23.2858876,Average,Positive,53,In Store,Tuesday,15.30196756
+51,2023-03-01 03:00:00,51,51,51,4,East,Cash,True,Rainy,26.64559965,Poor,Negative,55,Online Order,Tuesday,43.15247017
+52,2023-03-01 04:00:00,52,52,52,2,East,Online,True,Cloudy,29.26719792,Average,Positive,51,Online Order,Tuesday,33.75160778
+53,2023-03-01 05:00:00,53,53,53,2,North,Cash,True,Sunny,3.039,Good,Positive,28,Online Order,Tuesday,27.87966527
+54,2023-03-01 06:00:00,54,54,54,5,North,Online,True,Rainy,21.55939064,Average,Negative,51,Online Order,Tuesday,32.5944936
+55,2023-03-01 07:00:00,55,55,55,4,East,Cash,False,Cloudy,34.43547975,Average,Positive,22,Phone Order,Tuesday,70.82836938
+56,2023-03-01 08:00:00,56,56,56,5,South,Online,False,Rainy,33.35331006,Average,unknown,53,Online Order,Tuesday,64.83140087
+57,2023-03-01 09:00:00,57,57,57,1,South,Cash,False,Sunny,3.039,Poor,Neutral,27,Online Order,Tuesday,17.62585043
+58,2023-03-01 10:00:00,58,58,58,4,East,Credit Card,True,Sunny,32.34140365,Average,Positive,27,In Store,Tuesday,54.81329113
+59,2023-03-01 11:00:00,59,59,59,3,South,Cash,False,Rainy,3.039,Good,unknown,54,Online Order,Tuesday,40.18598002
+60,2023-03-01 12:00:00,60,60,60,1,North,Online,True,Sunny,26.92709722,Average,Positive,57,Phone Order,Tuesday,6.578887778
+61,2023-03-01 13:00:00,61,61,61,1,South,Cash,False,Cloudy,24.71651159,Poor,Neutral,42,Online Order,Tuesday,7.510395997
+62,2023-03-01 14:00:00,62,62,62,3,South,Credit Card,False,Cloudy,28.7145288,Excellent,Negative,32,Online Order,Tuesday,58.74113654
+63,2023-03-01 15:00:00,63,63,63,1,West,Cash,False,Rainy,3.039,Poor,Positive,33,Phone Order,Tuesday,8.427301201
+64,2023-03-01 16:00:00,64,64,64,4,West,Online,False,Sunny,26.16399357,Average,Positive,52,In Store,Tuesday,78.64712708
+65,2023-03-01 17:00:00,65,65,65,5,West,Online,False,Cloudy,29.4382879,Excellent,Positive,46,Phone Order,Tuesday,64.89345299
+66,2023-03-01 18:00:00,66,66,66,1,South,Credit Card,True,Cloudy,30.48969382,Average,Positive,36,In Store,Tuesday,7.036835706
+67,2023-03-01 19:00:00,67,67,67,4,East,Online,False,Cloudy,30.66682726,Poor,unknown,16,Online Order,Tuesday,25.95813217
+68,2023-03-01 20:00:00,68,68,68,2,North,Cash,True,Rainy,20.77949147,Excellent,Positive,27,In Store,Tuesday,16.26592212
+69,2023-03-01 21:00:00,69,69,69,4,South,Cash,True,Rainy,3.039,Excellent,Negative,37,In Store,Tuesday,75.5382398
+70,2023-03-01 22:00:00,70,70,70,5,East,Cash,True,Cloudy,26.87379972,Average,Negative,39,In Store,Tuesday,56.06126682
+71,2023-03-01 23:00:00,71,71,71,4,South,Online,True,Cloudy,23.93624123,Average,Neutral,42,Online Order,Tuesday,43.72605608
+72,2023-04-01 00:00:00,72,72,72,3,North,Cash,True,Sunny,23.62646761,Poor,Positive,25,In Store,Wednesday,29.09428175
+73,2023-04-01 01:00:00,73,73,73,5,South,Cash,True,Sunny,27.24521169,Average,Neutral,47,In Store,Wednesday,36.02963879
+74,2023-04-01 02:00:00,74,74,74,2,North,Cash,True,Sunny,33.30247309,Excellent,Neutral,38,Online Order,Wednesday,24.63553592
+75,2023-04-01 03:00:00,75,75,75,3,South,Credit Card,True,Rainy,25.67521373,Good,unknown,16,Phone Order,Wednesday,20.85215021
+76,2023-04-01 04:00:00,76,76,76,4,North,Online,False,Cloudy,31.2458862,Good,Neutral,44,Phone Order,Wednesday,70.12881418
+77,2023-04-01 05:00:00,77,77,77,5,South,Online,False,Rainy,21.45228096,Poor,Negative,31,Phone Order,Wednesday,52.77977397
+78,2023-04-01 06:00:00,78,78,78,2,North,Online,True,Cloudy,27.14085053,Average,Neutral,54,Online Order,Wednesday,21.24410703
+79,2023-04-01 07:00:00,79,79,79,3,West,Credit Card,True,Sunny,34.87529211,Poor,Positive,48,Online Order,Wednesday,36.33028928
+80,2023-04-01 08:00:00,80,80,80,2,South,Online,True,Sunny,31.55656704,Good,Neutral,52,Phone Order,Wednesday,23.32383139
+81,2023-04-01 09:00:00,81,81,81,4,South,Credit Card,False,Sunny,23.15792733,Good,Negative,36,In Store,Wednesday,79.69147838
+82,2023-04-01 10:00:00,82,82,82,2,East,Credit Card,False,Sunny,27.52162211,Average,Negative,19,Phone Order,Wednesday,26.36143364
+83,2023-04-01 11:00:00,83,83,83,1,East,Online,True,Cloudy,23.50437145,Excellent,Negative,54,Online Order,Wednesday,6.323025557
+84,2023-04-01 12:00:00,84,84,84,3,North,Cash,True,Sunny,26.14341391,Average,Neutral,30,In Store,Wednesday,42.30948037
+85,2023-04-01 13:00:00,85,85,85,2,South,Cash,False,Cloudy,31.70126036,Good,Neutral,27,In Store,Wednesday,14.54752879
+86,2023-04-01 14:00:00,86,86,86,4,North,Online,False,Cloudy,31.56837223,Excellent,Negative,40,Online Order,Wednesday,21.85625868
+87,2023-04-01 15:00:00,87,87,87,4,West,Online,True,Rainy,23.42150567,Poor,unknown,45,In Store,Wednesday,78.24452922
+88,2023-04-01 16:00:00,88,88,88,2,East,Credit Card,True,Sunny,3.039,Good,Positive,53,Phone Order,Wednesday,33.20616675
+89,2023-04-01 17:00:00,89,89,89,4,North,Online,True,Sunny,28.88852274,Poor,Neutral,37,Online Order,Wednesday,78.80653954
+90,2023-04-01 18:00:00,90,90,90,5,North,Credit Card,True,Rainy,25.69886436,Excellent,Neutral,26,Online Order,Wednesday,60.8408836
+91,2023-04-01 19:00:00,91,91,91,5,East,Online,False,Cloudy,27.52903371,Poor,Negative,28,Online Order,Wednesday,64.91931484
+92,2023-04-01 20:00:00,92,92,92,5,South,Cash,False,Sunny,29.0760688,Good,Neutral,32,Online Order,Wednesday,37.62527169
+93,2023-04-01 21:00:00,93,93,93,1,North,Cash,True,Cloudy,28.39835798,Average,Neutral,41,In Store,Wednesday,8.7036114
+94,2023-04-01 22:00:00,94,94,94,2,East,Online,True,Rainy,27.29607553,Poor,Negative,42,Online Order,Wednesday,35.15647645
+95,2023-04-01 23:00:00,95,95,95,1,South,Credit Card,True,Cloudy,27.57399206,Good,Negative,32,Online Order,Wednesday,10.34278471
+96,2023-05-01 00:00:00,96,96,96,4,West,Cash,False,Sunny,22.64617866,Good,Neutral,30,In Store,Thursday,69.60889843
+97,2023-05-01 01:00:00,97,97,97,1,East,Credit Card,True,Cloudy,3.039,Excellent,Positive,30,Online Order,Thursday,15.63520586
+98,2023-05-01 02:00:00,98,98,98,4,North,Online,True,Cloudy,28.1264048,Good,unknown,27,In Store,Thursday,30.63025552
+99,2023-05-01 03:00:00,99,99,99,4,West,Online,True,Sunny,21.96619793,Average,Positive,43,In Store,Thursday,50.44678197
+100,2023-05-01 04:00:00,100,100,100,3,South,Cash,False,Sunny,3.039,Average,unknown,23,Online Order,Thursday,45.48242947
+101,2023-05-01 05:00:00,101,101,101,5,South,Online,True,Cloudy,33.98665968,Poor,Positive,40,Phone Order,Thursday,42.62779111
+102,2023-05-01 06:00:00,102,102,102,4,East,Cash,False,Cloudy,34.20960349,Poor,Negative,42,Online Order,Thursday,69.84131063
+103,2023-05-01 07:00:00,103,103,103,3,East,Credit Card,True,Rainy,3.039,Poor,Negative,55,Phone Order,Thursday,39.51724459
+104,2023-05-01 08:00:00,104,104,104,5,East,Cash,True,Sunny,22.0327531,Poor,Negative,27,In Store,Thursday,37.39315378
+105,2023-05-01 09:00:00,105,105,105,4,South,Cash,True,Cloudy,27.7759944,Average,Neutral,50,Phone Order,Thursday,54.97906557
+106,2023-05-01 10:00:00,106,106,106,4,West,Credit Card,False,Sunny,21.68913844,Excellent,Negative,23,Online Order,Thursday,79.98282825
+107,2023-05-01 11:00:00,107,107,107,1,South,Cash,True,Rainy,34.00981128,Poor,Negative,28,Online Order,Thursday,7.257822375
+108,2023-05-01 12:00:00,108,108,108,1,North,Cash,True,Cloudy,22.75369441,Excellent,Neutral,26,Phone Order,Thursday,17.25135395
+109,2023-05-01 13:00:00,109,109,109,5,South,Online,False,Cloudy,23.7914879,Good,Neutral,46,Online Order,Thursday,40.54817524
+110,2023-05-01 14:00:00,110,110,110,4,North,Credit Card,False,Cloudy,26.0995479,Good,Positive,52,Phone Order,Thursday,66.94329977
+111,2023-05-01 15:00:00,111,111,111,2,West,Cash,False,Sunny,25.74746703,Poor,Neutral,17,In Store,Thursday,32.03733769
+112,2023-05-01 16:00:00,112,112,112,1,East,Credit Card,True,Rainy,3.039,Good,Neutral,30,Phone Order,Thursday,9.507340784
+113,2023-05-01 17:00:00,113,113,113,5,East,Credit Card,False,Sunny,26.84475231,Excellent,Negative,34,Phone Order,Thursday,49.43673382
+114,2023-05-01 18:00:00,114,114,114,4,South,Cash,True,Cloudy,22.5615239,Excellent,unknown,46,Phone Order,Thursday,67.55128352
+115,2023-05-01 19:00:00,115,115,115,4,East,Online,False,Rainy,24.00814843,Good,Positive,37,Phone Order,Thursday,47.68673071
+116,2023-05-01 20:00:00,116,116,116,2,West,Credit Card,False,Cloudy,27.63670078,Poor,Neutral,31,In Store,Thursday,31.92454086
+117,2023-05-01 21:00:00,117,117,117,5,East,Cash,False,Cloudy,22.21180876,Excellent,Negative,30,In Store,Thursday,36.09881105
+118,2023-05-01 22:00:00,118,118,118,4,South,Credit Card,True,Sunny,29.17483513,Excellent,unknown,52,In Store,Thursday,71.15346691
+119,2023-05-01 23:00:00,119,119,119,1,West,Online,True,Cloudy,28.4862096,Average,Negative,22,Phone Order,Thursday,15.66327075
+120,2023-06-01 00:00:00,120,120,120,2,North,Online,True,Rainy,30.72053475,Poor,Negative,33,In Store,Friday,37.20828427
+121,2023-06-01 01:00:00,121,121,121,5,South,Online,True,Cloudy,34.06556923,Average,Neutral,44,Online Order,Friday,34.92792843
+122,2023-06-01 02:00:00,122,122,122,2,North,Cash,True,Cloudy,33.68381842,Good,Negative,48,In Store,Friday,27.79043501
+123,2023-06-01 03:00:00,123,123,123,1,West,Cash,True,Sunny,3.039,Good,Positive,28,Phone Order,Friday,13.98680878
+124,2023-06-01 04:00:00,124,124,124,5,South,Online,True,Rainy,23.67073396,Average,Positive,36,Online Order,Friday,51.50955554
+125,2023-06-01 05:00:00,125,125,125,2,South,Cash,True,Sunny,21.9734796,Poor,unknown,58,Phone Order,Friday,23.75399274
+126,2023-06-01 06:00:00,126,126,126,3,West,Online,True,Cloudy,24.53415051,Excellent,Negative,31,Online Order,Friday,16.70917035
+127,2023-06-01 07:00:00,127,127,127,1,East,Cash,False,Sunny,33.42627759,Good,unknown,29,Phone Order,Friday,16.18790058
+128,2023-06-01 08:00:00,128,128,128,1,South,Online,False,Sunny,34.58080212,Poor,Negative,46,Phone Order,Friday,13.23983719
+129,2023-06-01 09:00:00,129,129,129,1,South,Credit Card,True,Sunny,32.88987427,Poor,unknown,27,Online Order,Friday,5.866115778
+130,2023-06-01 10:00:00,130,130,130,3,North,Online,True,Sunny,21.65026582,Good,Neutral,35,In Store,Friday,45.63401518
+131,2023-06-01 11:00:00,131,131,131,3,East,Online,True,Cloudy,34.21141997,Good,Negative,54,Online Order,Friday,36.00519348
+132,2023-06-01 12:00:00,132,132,132,4,North,Cash,True,Cloudy,26.35037041,Poor,Neutral,47,Online Order,Friday,22.06767557
+133,2023-06-01 13:00:00,133,133,133,2,North,Cash,False,Rainy,20.13965436,Excellent,Negative,41,Online Order,Friday,39.08823181
+134,2023-06-01 14:00:00,134,134,134,4,East,Cash,False,Sunny,26.63590611,Average,Negative,49,Online Order,Friday,76.94672859
+135,2023-06-01 15:00:00,135,135,135,2,East,Cash,True,Sunny,20.69103755,Good,Positive,30,Online Order,Friday,25.38707248
+136,2023-06-01 16:00:00,136,136,136,3,West,Cash,False,Rainy,3.039,Average,Neutral,42,Phone Order,Friday,19.21525893
+137,2023-06-01 17:00:00,137,137,137,3,East,Cash,False,Sunny,25.07831041,Poor,Positive,48,Phone Order,Friday,48.95795497
+138,2023-06-01 18:00:00,138,138,138,4,South,Credit Card,True,Rainy,27.101524,Average,unknown,15,In Store,Friday,49.51586601
+139,2023-06-01 19:00:00,139,139,139,5,East,Online,True,Cloudy,3.039,Excellent,unknown,55,In Store,Friday,47.68356087
+140,2023-06-01 20:00:00,140,140,140,4,West,Online,True,Rainy,3.039,Poor,unknown,45,Online Order,Friday,49.48509065
+141,2023-06-01 21:00:00,141,141,141,2,West,Online,True,Sunny,29.92852365,Excellent,Neutral,50,In Store,Friday,25.67332436
+142,2023-06-01 22:00:00,142,142,142,4,West,Credit Card,False,Rainy,26.51073303,Poor,Positive,58,In Store,Friday,53.76270194
+143,2023-06-01 23:00:00,143,143,143,1,East,Online,True,Cloudy,32.29141781,Excellent,Neutral,47,Online Order,Friday,11.6183557
+144,2023-07-01 00:00:00,144,144,144,2,East,Credit Card,False,Sunny,33.58373206,Poor,Neutral,47,Phone Order,Saturday,28.17265909
+145,2023-07-01 01:00:00,145,145,145,2,North,Credit Card,True,Cloudy,21.7963995,Excellent,Negative,53,Phone Order,Saturday,37.56204132
+146,2023-07-01 02:00:00,146,146,146,5,North,Credit Card,False,Cloudy,27.97899466,Poor,Positive,32,In Store,Saturday,52.17010653
+147,2023-07-01 03:00:00,147,147,147,3,South,Online,True,Rainy,24.2676794,Excellent,Neutral,37,Phone Order,Saturday,47.65724084
+148,2023-07-01 04:00:00,148,148,148,2,North,Credit Card,True,Cloudy,20.70591797,Poor,Positive,37,Phone Order,Saturday,36.8335767
+149,2023-07-01 05:00:00,149,149,149,3,South,Online,False,Sunny,30.02820043,Excellent,Positive,29,In Store,Saturday,35.51906741
+150,2023-07-01 06:00:00,150,150,150,4,West,Online,False,Cloudy,3.039,Good,Neutral,40,Online Order,Saturday,46.60735018
+151,2023-07-01 07:00:00,151,151,151,1,North,Cash,False,Cloudy,22.44353982,Average,Positive,44,In Store,Saturday,14.03175478
+152,2023-07-01 08:00:00,152,152,152,5,East,Cash,True,Rainy,32.18620486,Poor,Negative,39,In Store,Saturday,69.35550696
+153,2023-07-01 09:00:00,153,153,153,3,North,Credit Card,False,Cloudy,32.800936,Excellent,Negative,59,In Store,Saturday,51.2965204
+154,2023-07-01 10:00:00,154,154,154,2,South,Credit Card,False,Rainy,33.71510664,Good,Negative,30,Online Order,Saturday,24.29450151
+155,2023-07-01 11:00:00,155,155,155,3,North,Online,False,Rainy,23.97927634,Poor,Negative,53,Online Order,Saturday,59.82553273
+156,2023-07-01 12:00:00,156,156,156,2,West,Credit Card,False,Sunny,3.039,Poor,Positive,59,Online Order,Saturday,11.78414707
+157,2023-07-01 13:00:00,157,157,157,3,East,Credit Card,False,Sunny,24.80994132,Poor,Negative,28,Online Order,Saturday,15.14255319
+158,2023-07-01 14:00:00,158,158,158,2,South,Online,False,Sunny,28.2850702,Average,Neutral,31,In Store,Saturday,29.20594935
+159,2023-07-01 15:00:00,159,159,159,4,East,Credit Card,False,Sunny,20.75761206,Excellent,Negative,26,Phone Order,Saturday,37.90609474
+160,2023-07-01 16:00:00,160,160,160,2,East,Credit Card,False,Rainy,20.65821633,Excellent,Neutral,43,In Store,Saturday,17.21147166
+161,2023-07-01 17:00:00,161,161,161,2,South,Online,False,Cloudy,30.80559819,Poor,Neutral,46,Online Order,Saturday,19.3569724
+162,2023-07-01 18:00:00,162,162,162,1,East,Online,True,Sunny,26.66719967,Poor,Negative,38,Phone Order,Saturday,8.840713477
+163,2023-07-01 19:00:00,163,163,163,2,East,Cash,True,Sunny,23.84438563,Poor,Negative,27,In Store,Saturday,10.92370149
+164,2023-07-01 20:00:00,164,164,164,1,North,Online,False,Sunny,22.85620244,Good,unknown,34,Phone Order,Saturday,19.57299564
+165,2023-07-01 21:00:00,165,165,165,5,East,Cash,True,Cloudy,30.04930236,Poor,Neutral,29,Online Order,Saturday,41.55591163
+166,2023-07-01 22:00:00,166,166,166,1,East,Credit Card,True,Sunny,20.00602316,Average,Negative,18,Phone Order,Saturday,16.01044644
+167,2023-07-01 23:00:00,167,167,167,4,East,Online,False,Cloudy,32.08836754,Excellent,Positive,48,Phone Order,Saturday,65.75578368
+168,2023-08-01 00:00:00,168,168,168,1,East,Online,False,Rainy,21.18874409,Average,Negative,42,Online Order,Sunday,18.93886097
+169,2023-08-01 01:00:00,169,169,169,5,South,Online,False,Rainy,22.87234422,Poor,unknown,16,Phone Order,Sunday,27.29120928
+170,2023-08-01 02:00:00,170,170,170,4,West,Credit Card,False,Rainy,25.79354593,Good,Negative,44,In Store,Sunday,72.32290031
+171,2023-08-01 03:00:00,171,171,171,3,North,Cash,False,Cloudy,27.2728811,Poor,Neutral,40,Phone Order,Sunday,38.72517814
+172,2023-08-01 04:00:00,172,172,172,3,East,Credit Card,False,Sunny,25.32492674,Poor,Negative,40,In Store,Sunday,43.46448495
+173,2023-08-01 05:00:00,173,173,173,1,East,Credit Card,True,Sunny,24.81068247,Poor,Positive,34,Phone Order,Sunday,14.66705416
+174,2023-08-01 06:00:00,174,174,174,1,South,Online,False,Sunny,34.45874018,Poor,Negative,56,Phone Order,Sunday,17.29696707
+175,2023-08-01 07:00:00,175,175,175,5,West,Cash,True,Sunny,29.62369522,Poor,Negative,42,Online Order,Sunday,50.00554916
+176,2023-08-01 08:00:00,176,176,176,5,East,Credit Card,False,Sunny,20.35149433,Excellent,Positive,34,Online Order,Sunday,79.97883924
+177,2023-08-01 09:00:00,177,177,177,2,South,Online,False,Cloudy,26.45263863,Average,Positive,25,In Store,Sunday,25.85734329
+178,2023-08-01 10:00:00,178,178,178,5,North,Credit Card,True,Rainy,33.1251305,Good,unknown,24,Online Order,Sunday,84.50455107
+179,2023-08-01 11:00:00,179,179,179,2,North,Credit Card,False,Sunny,24.5218428,Poor,Neutral,37,Online Order,Sunday,39.71638098
+180,2023-08-01 12:00:00,180,180,180,4,East,Online,False,Rainy,21.41834517,Good,Neutral,51,Online Order,Sunday,32.03906104
+181,2023-08-01 13:00:00,181,181,181,1,East,Online,True,Cloudy,31.37577157,Excellent,unknown,55,Online Order,Sunday,19.91972962
+182,2023-08-01 14:00:00,182,182,182,4,West,Cash,False,Cloudy,3.039,Average,Positive,33,Online Order,Sunday,25.38872926
+183,2023-08-01 15:00:00,183,183,183,5,West,Credit Card,True,Sunny,28.55468762,Poor,Negative,59,In Store,Sunday,25.17381609
+184,2023-08-01 16:00:00,184,184,184,4,East,Online,False,Cloudy,20.80364839,Excellent,Negative,32,In Store,Sunday,22.64971617
+185,2023-08-01 17:00:00,185,185,185,4,South,Online,False,Rainy,22.10748515,Excellent,Negative,41,Online Order,Sunday,40.50694428
+186,2023-08-01 18:00:00,186,186,186,4,West,Cash,True,Sunny,29.33824094,Average,Neutral,20,Online Order,Sunday,57.97437984
+187,2023-08-01 19:00:00,187,187,187,5,East,Cash,False,Sunny,23.11735762,Poor,Positive,24,In Store,Sunday,30.17721557
+188,2023-08-01 20:00:00,188,188,188,4,West,Online,True,Rainy,27.5610512,Average,Positive,16,Phone Order,Sunday,20.33994887
+189,2023-08-01 21:00:00,189,189,189,2,East,Cash,True,Sunny,28.17322529,Average,Positive,38,In Store,Sunday,38.11273085
+190,2023-08-01 22:00:00,190,190,190,5,North,Online,True,Sunny,3.039,Good,Negative,52,Phone Order,Sunday,86.6444977
+191,2023-08-01 23:00:00,191,191,191,4,East,Credit Card,False,Rainy,34.22637733,Good,Neutral,42,Online Order,Sunday,68.55099027
+192,2023-09-01 00:00:00,192,192,192,5,North,Cash,False,Sunny,32.6369616,Average,Positive,42,Online Order,Monday,91.33182066
+193,2023-09-01 01:00:00,193,193,193,3,West,Credit Card,True,Sunny,30.83560261,Good,Neutral,59,In Store,Monday,46.50154227
+194,2023-09-01 02:00:00,194,194,194,2,East,Credit Card,False,Rainy,21.169908,Excellent,Positive,53,Online Order,Monday,13.13212389
+195,2023-09-01 03:00:00,195,195,195,4,West,Credit Card,False,Cloudy,3.039,Average,Neutral,16,Phone Order,Monday,43.94601128
+196,2023-09-01 04:00:00,196,196,196,3,North,Online,False,Rainy,27.39172019,Poor,Positive,19,Phone Order,Monday,47.54172689
+197,2023-09-01 05:00:00,197,197,197,3,East,Credit Card,True,Sunny,22.41070024,Poor,Neutral,25,In Store,Monday,27.61505074
+198,2023-09-01 06:00:00,198,198,198,5,West,Credit Card,False,Rainy,34.67398195,Excellent,Positive,24,Phone Order,Monday,76.55547731
+199,2023-09-01 07:00:00,199,199,199,3,North,Credit Card,True,Sunny,22.37780351,Poor,Positive,57,In Store,Monday,16.10243017
+200,2023-09-01 08:00:00,200,200,200,2,West,Online,False,Sunny,27.31201753,Poor,Neutral,16,In Store,Monday,19.18412023
+201,2023-09-01 09:00:00,201,201,201,2,South,Credit Card,False,Rainy,25.46181585,Average,unknown,29,Phone Order,Monday,26.47391009
+202,2023-09-01 10:00:00,202,202,202,1,North,Credit Card,True,Sunny,29.59079632,Excellent,Negative,53,Phone Order,Monday,14.48134744
+203,2023-09-01 11:00:00,203,203,203,2,North,Cash,False,Cloudy,21.93554613,Average,Neutral,55,Phone Order,Monday,27.31121993
+204,2023-09-01 12:00:00,204,204,204,3,North,Online,True,Sunny,26.45474642,Excellent,Positive,51,Phone Order,Monday,46.39903242
+205,2023-09-01 13:00:00,205,205,205,2,East,Credit Card,False,Rainy,24.12057549,Average,Positive,21,Phone Order,Monday,10.18266245
+206,2023-09-01 14:00:00,206,206,206,5,East,Cash,True,Cloudy,33.31627287,Average,Neutral,34,Phone Order,Monday,32.57059
+207,2023-09-01 15:00:00,207,207,207,1,East,Online,False,Cloudy,20.60878568,Good,Negative,48,Phone Order,Monday,18.03416378
+208,2023-09-01 16:00:00,208,208,208,3,South,Online,False,Sunny,33.70591241,Poor,Neutral,49,Online Order,Monday,45.67868898
+209,2023-09-01 17:00:00,209,209,209,1,South,Online,False,Rainy,32.49491208,Excellent,Positive,48,In Store,Monday,6.69397464
+210,2023-09-01 18:00:00,210,210,210,3,North,Online,True,Sunny,24.46356075,Poor,Positive,36,In Store,Monday,52.89334968
+211,2023-09-01 19:00:00,211,211,211,5,South,Online,True,Sunny,3.039,Good,Negative,45,Phone Order,Monday,43.16734134
+212,2023-09-01 20:00:00,212,212,212,1,West,Online,True,Rainy,20.46820341,Excellent,Neutral,37,In Store,Monday,12.17389826
+213,2023-09-01 21:00:00,213,213,213,4,North,Credit Card,False,Rainy,3.039,Good,Positive,33,Phone Order,Monday,28.71179077
+214,2023-09-01 22:00:00,214,214,214,3,North,Credit Card,True,Sunny,27.89892414,Poor,Positive,18,Online Order,Monday,46.95495254
+215,2023-09-01 23:00:00,215,215,215,4,West,Credit Card,True,Cloudy,24.54921539,Average,Positive,38,In Store,Monday,60.01126526
+216,2023-10-01 00:00:00,216,216,216,1,North,Credit Card,True,Sunny,25.43874819,Good,Neutral,34,In Store,Tuesday,8.166687067
+217,2023-10-01 01:00:00,217,217,217,4,South,Cash,True,Cloudy,20.9960803,Good,Neutral,53,Online Order,Tuesday,71.80404601
+218,2023-10-01 02:00:00,218,218,218,4,East,Credit Card,True,Sunny,34.84024271,Average,Negative,42,Online Order,Tuesday,44.07836145
+219,2023-10-01 03:00:00,219,219,219,1,West,Online,True,Rainy,20.58937918,Poor,Positive,53,Online Order,Tuesday,9.387726366
+220,2023-10-01 04:00:00,220,220,220,5,South,Credit Card,True,Cloudy,29.82360685,Good,Positive,31,In Store,Tuesday,36.42471921
+221,2023-10-01 05:00:00,221,221,221,4,West,Credit Card,True,Rainy,26.64103892,Poor,Negative,33,In Store,Tuesday,35.97008075
+222,2023-10-01 06:00:00,222,222,222,4,West,Online,True,Rainy,34.23374327,Average,Positive,49,Online Order,Tuesday,21.32161527
+223,2023-10-01 07:00:00,223,223,223,5,North,Credit Card,True,Rainy,23.6899961,Excellent,Negative,46,Online Order,Tuesday,68.74431193
+224,2023-10-01 08:00:00,224,224,224,4,North,Credit Card,False,Rainy,27.98130236,Good,Negative,53,Online Order,Tuesday,70.53384478
+225,2023-10-01 09:00:00,225,225,225,4,South,Credit Card,False,Rainy,27.23534313,Poor,Positive,49,Online Order,Tuesday,52.93882697
+226,2023-10-01 10:00:00,226,226,226,4,West,Cash,True,Sunny,30.54299666,Average,Neutral,44,Online Order,Tuesday,33.15643772
+227,2023-10-01 11:00:00,227,227,227,2,North,Credit Card,False,Cloudy,21.02015348,Average,Neutral,31,Phone Order,Tuesday,11.01007535
+228,2023-10-01 12:00:00,228,228,228,5,North,Online,False,Sunny,22.90683695,Good,Neutral,56,Online Order,Tuesday,41.09710549
+229,2023-10-01 13:00:00,229,229,229,4,West,Online,True,Sunny,23.2184723,Excellent,Neutral,43,Phone Order,Tuesday,44.96728568
+230,2023-10-01 14:00:00,230,230,230,5,South,Credit Card,True,Sunny,31.07226132,Good,Positive,20,In Store,Tuesday,81.97085715
+231,2023-10-01 15:00:00,231,231,231,3,South,Credit Card,True,Rainy,22.83708044,Poor,Negative,31,In Store,Tuesday,23.45292836
+232,2023-10-01 16:00:00,232,232,232,3,West,Credit Card,False,Sunny,28.60237646,Average,Negative,31,Phone Order,Tuesday,47.3906154
+233,2023-10-01 17:00:00,233,233,233,4,South,Online,True,Cloudy,23.22865731,Excellent,Positive,28,Online Order,Tuesday,72.0160081
+234,2023-10-01 18:00:00,234,234,234,5,North,Online,False,Sunny,32.92437425,Poor,Neutral,38,In Store,Tuesday,59.04601361
+235,2023-10-01 19:00:00,235,235,235,5,West,Cash,True,Rainy,34.13278182,Good,Negative,51,Online Order,Tuesday,86.60739937
+236,2023-10-01 20:00:00,236,236,236,5,North,Cash,False,Cloudy,3.039,Average,Positive,54,Online Order,Tuesday,66.5993011
+237,2023-10-01 21:00:00,237,237,237,2,East,Cash,False,Cloudy,25.28463326,Good,Positive,53,Phone Order,Tuesday,29.11272511
+238,2023-10-01 22:00:00,238,238,238,3,East,Online,True,Cloudy,23.51086663,Excellent,Neutral,46,In Store,Tuesday,38.68253072
+239,2023-10-01 23:00:00,239,239,239,5,South,Cash,True,Cloudy,20.74671502,Excellent,Positive,50,In Store,Tuesday,59.73795376
+240,2023-11-01 00:00:00,240,240,240,5,East,Credit Card,False,Sunny,24.02750114,Excellent,Negative,51,Phone Order,Wednesday,42.59900813
+241,2023-11-01 01:00:00,241,241,241,2,North,Credit Card,False,Rainy,29.8135367,Excellent,Negative,28,Online Order,Wednesday,19.09582178
+242,2023-11-01 02:00:00,242,242,242,2,East,Online,True,Cloudy,28.00425397,Excellent,Positive,41,Online Order,Wednesday,18.69910357
+243,2023-11-01 03:00:00,243,243,243,5,North,Cash,True,Cloudy,34.16061917,Good,Negative,33,In Store,Wednesday,67.24666982
+244,2023-11-01 04:00:00,244,244,244,1,South,Credit Card,False,Rainy,25.94415894,Excellent,Positive,45,Phone Order,Wednesday,6.799305395
+245,2023-11-01 05:00:00,245,245,245,5,South,Online,True,Sunny,30.40795013,Excellent,Negative,23,Phone Order,Wednesday,93.7593768
+246,2023-11-01 06:00:00,246,246,246,5,North,Cash,False,Cloudy,27.33984121,Average,Neutral,52,Online Order,Wednesday,79.0491359
+247,2023-11-01 07:00:00,247,247,247,2,East,Credit Card,True,Sunny,27.68864324,Excellent,Negative,31,Online Order,Wednesday,22.04336893
+248,2023-11-01 08:00:00,248,248,248,2,South,Cash,True,Sunny,24.01661472,Average,unknown,33,Phone Order,Wednesday,14.75872434
+249,2023-11-01 09:00:00,249,249,249,5,West,Online,True,Sunny,3.039,Average,Neutral,58,In Store,Wednesday,91.14941273
+250,2023-11-01 10:00:00,250,250,250,5,South,Cash,False,Sunny,3.039,Average,Positive,18,Online Order,Wednesday,86.78335676
+251,2023-11-01 11:00:00,251,251,251,5,East,Online,True,Cloudy,30.59963783,Good,Neutral,25,Phone Order,Wednesday,79.12911645
+252,2023-11-01 12:00:00,252,252,252,2,West,Cash,False,Cloudy,34.10959999,Good,Negative,36,Phone Order,Wednesday,18.14641142
+253,2023-11-01 13:00:00,253,253,253,5,East,Credit Card,True,Sunny,24.93981916,Poor,Negative,18,Phone Order,Wednesday,55.18349781
+254,2023-11-01 14:00:00,254,254,254,5,North,Online,False,Sunny,20.63300703,Poor,Neutral,31,In Store,Wednesday,32.70611893
+255,2023-11-01 15:00:00,255,255,255,4,West,Online,False,Rainy,27.44442688,Average,Positive,22,Online Order,Wednesday,31.34237148
+256,2023-11-01 16:00:00,256,256,256,1,East,Online,True,Rainy,28.16691998,Good,Neutral,48,Online Order,Wednesday,16.74524956
+257,2023-11-01 17:00:00,257,257,257,3,West,Cash,False,Rainy,22.52660827,Excellent,Negative,25,Online Order,Wednesday,47.17674235
+258,2023-11-01 18:00:00,258,258,258,1,East,Cash,False,Cloudy,31.40696909,Poor,Negative,45,In Store,Wednesday,13.90228644
+259,2023-11-01 19:00:00,259,259,259,4,West,Credit Card,False,Rainy,34.77393663,Good,Neutral,25,Online Order,Wednesday,73.74360356
+260,2023-11-01 20:00:00,260,260,260,3,East,Online,False,Cloudy,34.18662076,Excellent,Neutral,52,Online Order,Wednesday,41.2469933
+261,2023-11-01 21:00:00,261,261,261,5,North,Online,True,Cloudy,22.95659058,Excellent,Neutral,35,Online Order,Wednesday,60.0226
+262,2023-11-01 22:00:00,262,262,262,4,West,Cash,True,Cloudy,33.1304486,Good,Negative,44,Online Order,Wednesday,40.42224478
+263,2023-11-01 23:00:00,263,263,263,5,West,Cash,True,Cloudy,30.56740455,Poor,Negative,24,In Store,Wednesday,95.53363793
+264,2023-12-01 00:00:00,264,264,264,2,West,Credit Card,False,Rainy,26.80769846,Good,Negative,40,Phone Order,Thursday,12.48146385
+265,2023-12-01 01:00:00,265,265,265,4,West,Credit Card,False,Sunny,3.039,Poor,Positive,41,Phone Order,Thursday,75.85324232
+266,2023-12-01 02:00:00,266,266,266,2,North,Cash,True,Sunny,32.74400262,Average,Negative,22,Online Order,Thursday,34.8014398
+267,2023-12-01 03:00:00,267,267,267,4,West,Online,True,Sunny,27.20202409,Good,unknown,53,Online Order,Thursday,27.79579547
+268,2023-12-01 04:00:00,268,268,268,4,South,Credit Card,False,Rainy,25.59811054,Good,Positive,22,Online Order,Thursday,53.89906146
+269,2023-12-01 05:00:00,269,269,269,2,North,Cash,True,Sunny,27.3987124,Poor,Positive,22,In Store,Thursday,35.99643945
+270,2023-12-01 06:00:00,270,270,270,3,South,Cash,True,Rainy,28.68694706,Poor,Positive,48,Online Order,Thursday,40.73141236
+271,2023-12-01 07:00:00,271,271,271,1,West,Online,False,Rainy,22.83616481,Good,Positive,30,In Store,Thursday,18.60799732
+272,2023-12-01 08:00:00,272,272,272,5,East,Cash,True,Rainy,33.51361595,Excellent,Positive,55,Online Order,Thursday,95.72378626
+273,2023-12-01 09:00:00,273,273,273,4,South,Cash,False,Sunny,30.11280423,Excellent,Positive,27,Online Order,Thursday,45.34307133
+274,2023-12-01 10:00:00,274,274,274,5,West,Credit Card,True,Sunny,29.49903376,Excellent,Neutral,37,Phone Order,Thursday,53.29852461
+275,2023-12-01 11:00:00,275,275,275,2,South,Cash,False,Sunny,21.49244339,Average,Neutral,26,Online Order,Thursday,38.08963462
+276,2023-12-01 12:00:00,276,276,276,5,West,Cash,False,Cloudy,29.06260907,Average,Neutral,41,In Store,Thursday,75.63550459
+277,2023-12-01 13:00:00,277,277,277,2,West,Credit Card,False,Rainy,21.81440993,Poor,Neutral,36,Phone Order,Thursday,13.48068044
+278,2023-12-01 14:00:00,278,278,278,5,West,Online,False,Cloudy,21.18046513,Average,Negative,46,In Store,Thursday,28.17188119
+279,2023-12-01 15:00:00,279,279,279,1,East,Online,False,Rainy,27.90966343,Excellent,Positive,41,Phone Order,Thursday,13.46943576
+280,2023-12-01 16:00:00,280,280,280,1,South,Credit Card,True,Sunny,26.04178301,Good,Negative,16,In Store,Thursday,18.95256448
+281,2023-12-01 17:00:00,281,281,281,1,North,Credit Card,True,Rainy,3.039,Average,Positive,59,Phone Order,Thursday,17.66373054
+282,2023-12-01 18:00:00,282,282,282,1,North,Online,True,Rainy,21.33833252,Average,Positive,47,In Store,Thursday,15.1377162
+283,2023-12-01 19:00:00,283,283,283,1,North,Online,False,Cloudy,26.46474594,Excellent,Negative,40,In Store,Thursday,7.086737733
+284,2023-12-01 20:00:00,284,284,284,1,North,Online,True,Rainy,3.039,Average,Neutral,42,Online Order,Thursday,8.813470756
+285,2023-12-01 21:00:00,285,285,285,2,West,Online,False,Sunny,34.80650129,Poor,Negative,33,Phone Order,Thursday,36.2653368
+286,2023-12-01 22:00:00,286,286,286,4,South,Online,False,Rainy,28.41725319,Good,Negative,57,Phone Order,Thursday,30.9684342
+287,2023-12-01 23:00:00,287,287,287,5,South,Credit Card,True,Rainy,30.31155291,Excellent,Positive,19,Online Order,Thursday,45.88295562
+288,,288,288,288,1,East,Cash,False,Rainy,24.88127421,Poor,Positive,47,In Store,Friday,6.944009768
+289,,289,289,289,2,South,Online,True,Cloudy,21.42108372,Excellent,Positive,34,In Store,Friday,30.28324694
+290,,290,290,290,2,South,Online,False,Rainy,34.63806294,Poor,Neutral,44,Phone Order,Friday,38.31946916
+291,,291,291,291,2,South,Cash,False,Rainy,24.29388553,Good,Negative,59,In Store,Friday,18.06904095
+292,,292,292,292,4,East,Cash,True,Cloudy,26.35712278,Good,Negative,22,Phone Order,Friday,48.52439647
+293,,293,293,293,5,North,Cash,False,Cloudy,29.74795883,Poor,Neutral,52,Phone Order,Friday,72.57548048
+294,,294,294,294,4,South,Cash,True,Cloudy,20.37045947,Poor,Negative,31,In Store,Friday,79.96797489
+295,,295,295,295,3,East,Cash,False,Cloudy,3.039,Poor,Negative,58,In Store,Friday,19.71636292
+296,,296,296,296,2,East,Cash,True,Sunny,3.039,Poor,Positive,15,In Store,Friday,24.95712399
+297,,297,297,297,3,West,Credit Card,False,Sunny,24.17325781,Poor,Neutral,17,Online Order,Friday,32.3304054
+298,,298,298,298,1,East,Cash,True,Rainy,20.92411978,Poor,Positive,40,Phone Order,Friday,17.98730248
+299,,299,299,299,1,North,Cash,True,Sunny,22.43747623,Good,Neutral,45,In Store,Friday,12.13951597
+300,,300,300,300,4,South,Credit Card,False,Rainy,33.42550788,Poor,Positive,22,Online Order,Friday,26.65865148
+301,,301,301,301,5,East,Cash,True,Sunny,30.29036336,Average,Negative,57,In Store,Friday,72.5818109
+302,,302,302,302,3,North,Online,False,Cloudy,23.74852582,Good,Neutral,22,Phone Order,Friday,49.68512782
+303,,303,303,303,5,East,Online,False,Cloudy,20.98401147,Excellent,Neutral,49,Online Order,Friday,25.21609387
+304,,304,304,304,4,East,Cash,True,Sunny,30.35922969,Good,Positive,53,Phone Order,Friday,71.53740113
+305,,305,305,305,1,East,Credit Card,True,Sunny,28.58611589,Excellent,Neutral,42,In Store,Friday,7.790345
+306,,306,306,306,5,East,Online,True,Rainy,26.06779287,Excellent,Negative,18,In Store,Friday,66.40520235
+307,,307,307,307,5,East,Credit Card,True,Rainy,25.45417174,Average,Negative,30,In Store,Friday,56.18481255
+308,,308,308,308,1,North,Online,True,Rainy,23.25221414,Poor,Negative,27,Online Order,Friday,15.79480725
+309,,309,309,309,3,South,Cash,False,Cloudy,3.039,Poor,Positive,34,Online Order,Friday,31.70227267
+310,,310,310,310,1,South,Credit Card,True,Cloudy,34.56002042,Good,Neutral,19,Online Order,Friday,18.04644765
+311,,311,311,311,5,South,Credit Card,False,Cloudy,22.63572869,Poor,Positive,51,Online Order,Friday,79.78722707
+312,,312,312,312,3,South,Credit Card,True,Cloudy,3.039,Average,Negative,34,In Store,Saturday,44.1470927
+313,,313,313,313,3,North,Online,True,Rainy,26.36277584,Good,Neutral,38,In Store,Saturday,50.8308268
+314,,314,314,314,1,West,Online,True,Cloudy,3.039,Good,Negative,50,In Store,Saturday,16.31034552
+315,,315,315,315,5,West,Online,False,Cloudy,23.8122092,Good,Neutral,48,Online Order,Saturday,27.69540062
+316,,316,316,316,4,North,Cash,True,Cloudy,32.37702313,Poor,Neutral,59,Online Order,Saturday,43.68406123
+317,,317,317,317,5,North,Online,False,Cloudy,27.27883406,Poor,Positive,48,In Store,Saturday,94.8105473
+318,,318,318,318,2,East,Cash,False,Sunny,28.15108778,Poor,Neutral,33,In Store,Saturday,13.77172807
+319,,319,319,319,4,East,Credit Card,False,Rainy,24.57141369,Good,Negative,31,Online Order,Saturday,64.22579303
+320,,320,320,320,3,East,Credit Card,True,Rainy,22.72712699,Good,unknown,19,Phone Order,Saturday,58.85663151
+321,,321,321,321,4,South,Cash,False,Cloudy,21.28865582,Excellent,Negative,39,In Store,Saturday,23.13191774
+322,,322,322,322,3,East,Online,True,Sunny,30.71178711,Excellent,Positive,32,In Store,Saturday,45.69872463
+323,,323,323,323,3,West,Cash,False,Rainy,22.94351423,Poor,Negative,22,In Store,Saturday,36.06693636
+324,,324,324,324,4,South,Credit Card,True,Rainy,30.35113031,Good,unknown,41,Online Order,Saturday,54.75051532
+325,,325,325,325,3,East,Credit Card,False,Cloudy,25.85564669,Poor,Negative,29,In Store,Saturday,18.84036014
+326,,326,326,326,3,South,Cash,True,Cloudy,26.23662201,Poor,Negative,59,In Store,Saturday,16.93531283
+327,,327,327,327,2,West,Online,True,Rainy,27.03766244,Excellent,Neutral,27,In Store,Saturday,30.00599982
+328,,328,328,328,5,East,Online,True,Rainy,25.51562762,Average,Negative,30,In Store,Saturday,86.74820724
+329,,329,329,329,5,West,Cash,False,Sunny,21.50929966,Poor,Neutral,36,In Store,Saturday,83.65115012
+330,,330,330,330,2,West,Cash,False,Rainy,24.64447715,Average,Positive,34,Phone Order,Saturday,26.31417184
+331,,331,331,331,4,West,Online,True,Rainy,29.95601541,Average,Negative,27,Phone Order,Saturday,25.99200927
+332,,332,332,332,1,East,Credit Card,False,Cloudy,29.98676602,Good,Positive,34,In Store,Saturday,15.32066666
+333,,333,333,333,1,North,Cash,False,Rainy,24.29336461,Good,Negative,16,In Store,Saturday,8.628333253
+334,,334,334,334,1,East,Online,False,Cloudy,26.9015394,Poor,Negative,49,In Store,Saturday,18.66603054
+335,,335,335,335,2,West,Online,False,Rainy,22.90170842,Excellent,Positive,33,In Store,Saturday,35.14796079
+336,,336,336,336,2,East,Credit Card,False,Rainy,23.15558122,Excellent,Negative,59,Online Order,Sunday,31.28148901
+337,,337,337,337,3,West,Credit Card,False,Rainy,20.34570633,Poor,Negative,51,Online Order,Sunday,57.69806801
+338,,338,338,338,1,North,Credit Card,False,Sunny,33.45119825,Poor,Positive,20,Online Order,Sunday,5.471327323
+339,,339,339,339,4,South,Credit Card,True,Cloudy,23.16059998,Excellent,Negative,28,Phone Order,Sunday,64.1720255
+340,,340,340,340,4,North,Credit Card,True,Sunny,23.41300815,Average,Neutral,18,In Store,Sunday,39.81456676
+341,,341,341,341,1,North,Cash,False,Rainy,24.19402149,Poor,Negative,36,Online Order,Sunday,18.59098829
+342,,342,342,342,1,South,Online,True,Sunny,21.91112108,Average,Negative,53,In Store,Sunday,9.00012795
+343,,343,343,343,1,East,Cash,True,Cloudy,29.58894325,Poor,unknown,50,In Store,Sunday,15.87284749
+344,,344,344,344,2,South,Cash,True,Rainy,21.1271443,Poor,unknown,48,Phone Order,Sunday,36.32941059
+345,,345,345,345,2,East,Cash,False,Sunny,22.01303639,Average,Neutral,41,Phone Order,Sunday,11.24970455
+346,,346,346,346,2,East,Cash,False,Sunny,29.6713509,Average,unknown,21,Online Order,Sunday,21.92942739
+347,,347,347,347,5,West,Cash,False,Cloudy,25.09490931,Excellent,unknown,17,Online Order,Sunday,82.1731774
+348,,348,348,348,4,West,Credit Card,False,Sunny,30.6192174,Poor,Positive,47,Phone Order,Sunday,47.29513337
+349,,349,349,349,4,South,Credit Card,False,Cloudy,28.36137117,Good,unknown,16,Phone Order,Sunday,36.03515779
+350,,350,350,350,3,North,Online,True,Rainy,23.8403176,Good,Neutral,56,In Store,Sunday,24.8912407
+351,,351,351,351,2,South,Cash,False,Rainy,29.76241926,Poor,Positive,30,In Store,Sunday,13.94554801
+352,,352,352,352,5,East,Online,True,Sunny,21.7441052,Poor,Negative,39,Online Order,Sunday,89.28471699
+353,,353,353,353,5,West,Credit Card,False,Rainy,28.04615575,Poor,Negative,29,Online Order,Sunday,68.15165524
+354,,354,354,354,4,South,Credit Card,True,Rainy,26.55722158,Average,Positive,38,Phone Order,Sunday,24.5830967
+355,,355,355,355,2,South,Credit Card,False,Sunny,24.01810374,Good,Negative,29,Online Order,Sunday,21.47740971
+356,,356,356,356,3,West,Cash,False,Rainy,29.06007497,Good,Neutral,45,In Store,Sunday,31.54801429
+357,,357,357,357,2,West,Cash,False,Sunny,3.039,Good,Negative,28,Phone Order,Sunday,15.45217572
+358,,358,358,358,1,West,Credit Card,False,Cloudy,3.039,Poor,Positive,28,In Store,Sunday,11.53261438
+359,,359,359,359,2,East,Online,False,Cloudy,29.11644153,Average,Neutral,20,Phone Order,Sunday,19.96298096
+360,,360,360,360,1,West,Online,False,Cloudy,26.07058811,Poor,Negative,28,Phone Order,Monday,10.12705558
+361,,361,361,361,1,North,Credit Card,True,Sunny,23.3781065,Excellent,Neutral,31,In Store,Monday,16.08539837
+362,,362,362,362,3,South,Online,False,Sunny,23.85644134,Excellent,Positive,32,Online Order,Monday,25.04685235
+363,,363,363,363,4,West,Credit Card,True,Rainy,27.19182467,Good,Negative,34,Online Order,Monday,58.51159753
+364,,364,364,364,2,West,Online,False,Rainy,25.50916552,Poor,Negative,31,Online Order,Monday,27.11948872
+365,,365,365,365,1,East,Credit Card,True,Rainy,33.70721784,Excellent,Neutral,30,Online Order,Monday,13.52138769
+366,,366,366,366,2,East,Online,True,Rainy,25.52443201,Excellent,Negative,54,In Store,Monday,29.89022038
+367,,367,367,367,4,South,Cash,True,Rainy,25.60166887,Poor,Negative,53,Phone Order,Monday,52.90292217
+368,,368,368,368,4,North,Credit Card,True,Sunny,25.75301769,Average,Negative,46,In Store,Monday,72.75530689
+369,,369,369,369,5,South,Credit Card,True,Sunny,32.54930316,Poor,Negative,58,Online Order,Monday,75.6685069
+370,,370,370,370,4,West,Online,True,Cloudy,29.76182481,Poor,Positive,23,Online Order,Monday,52.81779508
+371,,371,371,371,3,North,Credit Card,False,Cloudy,29.21253275,Average,Negative,41,In Store,Monday,52.33934041
+372,,372,372,372,1,North,Credit Card,True,Cloudy,25.01214534,Good,unknown,47,Phone Order,Monday,14.09219847
+373,,373,373,373,5,North,Credit Card,False,Cloudy,32.26856265,Good,Positive,24,In Store,Monday,46.83581858
+374,,374,374,374,3,North,Cash,False,Sunny,20.57545792,Good,Neutral,31,In Store,Monday,24.31927132
+375,,375,375,375,2,South,Cash,True,Sunny,33.06195759,Average,Neutral,50,In Store,Monday,14.56983357
+376,,376,376,376,1,East,Online,True,Sunny,27.6912485,Excellent,Neutral,31,Phone Order,Monday,18.49182819
+377,,377,377,377,4,East,Cash,False,Rainy,25.97375352,Average,Positive,32,In Store,Monday,62.60812591
+378,,378,378,378,1,West,Online,True,Rainy,27.45750921,Poor,Positive,37,In Store,Monday,19.06067657
+379,,379,379,379,2,East,Cash,True,Cloudy,30.01123296,Average,Positive,48,Online Order,Monday,28.09875417
+380,,380,380,380,5,East,Online,True,Rainy,20.1914814,Excellent,Negative,22,In Store,Monday,60.50506611
+381,,381,381,381,5,East,Cash,True,Sunny,33.07327785,Excellent,Neutral,27,Online Order,Monday,29.47873667
+382,,382,382,382,5,East,Cash,True,Cloudy,26.70109288,Poor,Positive,37,Online Order,Monday,75.37317112
+383,,383,383,383,4,West,Online,True,Cloudy,3.039,Good,Neutral,34,Online Order,Monday,54.93252559
+384,,384,384,384,3,South,Credit Card,True,Rainy,22.07368348,Excellent,Positive,36,Phone Order,Tuesday,59.55940021
+385,,385,385,385,3,North,Credit Card,False,Cloudy,26.59198062,Excellent,unknown,37,Online Order,Tuesday,25.762145
+386,,386,386,386,1,East,Cash,True,Rainy,27.44484157,Excellent,Positive,55,In Store,Tuesday,12.96106033
+387,,387,387,387,4,South,Online,False,Rainy,26.05470042,Poor,unknown,49,In Store,Tuesday,59.05744011
+388,,388,388,388,5,East,Credit Card,False,Cloudy,30.17990141,Excellent,Negative,17,Online Order,Tuesday,73.34433811
+389,,389,389,389,5,East,Online,False,Rainy,26.31344793,Good,Positive,48,Online Order,Tuesday,67.09701572
+390,,390,390,390,2,North,Credit Card,False,Rainy,34.42126367,Poor,Positive,47,In Store,Tuesday,33.30784031
+391,,391,391,391,2,North,Online,True,Rainy,3.039,Good,unknown,31,Online Order,Tuesday,16.14943629
+392,,392,392,392,5,North,Cash,False,Rainy,32.11216903,Excellent,Negative,59,Phone Order,Tuesday,79.42204002
+393,,393,393,393,5,East,Online,False,Cloudy,21.64033855,Excellent,Neutral,33,Online Order,Tuesday,71.48009286
+394,,394,394,394,4,East,Credit Card,False,Sunny,25.95936939,Good,Neutral,44,Phone Order,Tuesday,73.76450671
+395,,395,395,395,3,East,Cash,False,Sunny,25.05271552,Poor,Neutral,37,Phone Order,Tuesday,53.12374976
+396,,396,396,396,2,North,Online,False,Rainy,28.54223582,Poor,Neutral,29,Phone Order,Tuesday,19.45441117
+397,,397,397,397,3,West,Credit Card,True,Rainy,32.9167028,Good,Positive,28,Online Order,Tuesday,27.43067962
+398,,398,398,398,4,South,Cash,True,Rainy,21.17507327,Excellent,Negative,16,Phone Order,Tuesday,78.89919943
+399,,399,399,399,5,West,Online,False,Sunny,21.08862197,Average,Positive,53,Phone Order,Tuesday,64.54488857
+400,,400,400,400,3,East,Credit Card,True,Rainy,32.75476562,Good,Negative,32,Online Order,Tuesday,55.78894338
+401,,401,401,401,5,East,Online,True,Cloudy,23.19275129,Good,Neutral,20,Phone Order,Tuesday,37.29107678
+402,,402,402,402,5,West,Online,False,Cloudy,3.039,Good,Negative,46,Online Order,Tuesday,73.21141861
+403,,403,403,403,1,East,Cash,False,Cloudy,28.14317199,Excellent,Positive,35,In Store,Tuesday,17.14790281
+404,,404,404,404,3,South,Cash,False,Sunny,32.49340392,Poor,Positive,54,Phone Order,Tuesday,57.63278623
+405,,405,405,405,3,East,Credit Card,True,Rainy,21.87633365,Excellent,Neutral,42,Online Order,Tuesday,30.18030635
+406,,406,406,406,5,South,Cash,False,Rainy,21.94674449,Good,Positive,41,In Store,Tuesday,79.37358774
+407,,407,407,407,4,West,Credit Card,True,Rainy,28.3522754,Excellent,unknown,16,Phone Order,Tuesday,52.32878054
+408,,408,408,408,1,West,Online,True,Sunny,34.1956798,Excellent,Negative,47,Phone Order,Wednesday,5.909433891
+409,,409,409,409,5,East,Online,True,Sunny,3.039,Good,Positive,30,Online Order,Wednesday,76.7499803
+410,,410,410,410,2,South,Credit Card,False,Sunny,24.9041315,Excellent,unknown,53,In Store,Wednesday,30.70289675
+411,,411,411,411,2,East,Online,True,Sunny,3.039,Average,Neutral,36,Online Order,Wednesday,37.91820415
+412,,412,412,412,1,North,Cash,False,Cloudy,33.95672901,Excellent,Positive,57,Phone Order,Wednesday,12.45968669
+413,,413,413,413,4,North,Online,False,Sunny,32.55391749,Excellent,Neutral,27,Phone Order,Wednesday,33.81505524
+414,,414,414,414,5,North,Cash,False,Sunny,34.93225416,Poor,Negative,16,Phone Order,Wednesday,28.34228676
+415,,415,415,415,3,North,Credit Card,False,Sunny,3.039,Poor,Negative,28,Phone Order,Wednesday,33.7038984
+416,,416,416,416,1,East,Credit Card,False,Rainy,21.69287217,Good,Positive,52,In Store,Wednesday,9.528750501
+417,,417,417,417,4,North,Online,True,Rainy,29.14201645,Good,Positive,55,In Store,Wednesday,65.66529836
+418,,418,418,418,3,South,Online,True,Rainy,32.30864659,Poor,Negative,42,Online Order,Wednesday,30.94204942
+419,,419,419,419,2,West,Cash,True,Cloudy,24.27866513,Average,Neutral,21,Online Order,Wednesday,38.47213589
+420,,420,420,420,2,West,Cash,True,Cloudy,23.58816632,Excellent,Positive,32,Online Order,Wednesday,38.86930609
+421,,421,421,421,3,North,Online,True,Sunny,31.80463699,Average,Positive,55,Phone Order,Wednesday,42.94088656
+422,,422,422,422,1,North,Online,False,Rainy,20.84572781,Average,Neutral,50,Online Order,Wednesday,18.92990431
+423,,423,423,423,2,North,Credit Card,False,Cloudy,25.54073971,Poor,Positive,55,In Store,Wednesday,32.82563034
+424,,424,424,424,5,East,Credit Card,True,Rainy,27.58713834,Good,Neutral,50,Online Order,Wednesday,66.01447307
+425,,425,425,425,3,West,Credit Card,True,Cloudy,28.40523012,Excellent,Neutral,58,Online Order,Wednesday,23.11385709
+426,,426,426,426,3,North,Online,True,Cloudy,30.92922735,Good,Neutral,18,In Store,Wednesday,35.63690746
+427,,427,427,427,2,South,Online,False,Sunny,25.32268585,Average,Neutral,44,In Store,Wednesday,26.8262339
+428,,428,428,428,1,North,Online,False,Sunny,3.039,Average,Neutral,38,Phone Order,Wednesday,17.95942371
+429,,429,429,429,5,West,Credit Card,False,Cloudy,28.78063134,Good,Negative,34,In Store,Wednesday,61.10000324
+430,,430,430,430,1,North,Online,True,Sunny,3.039,Good,Neutral,45,In Store,Wednesday,18.46512009
+431,,431,431,431,4,West,Cash,True,Cloudy,29.6072494,Poor,Negative,38,Online Order,Wednesday,60.46093874
+432,,432,432,432,4,North,Online,True,Cloudy,3.039,Good,Neutral,21,In Store,Thursday,28.21994378
+433,,433,433,433,2,South,Online,True,Rainy,21.2697313,Good,Positive,40,Phone Order,Thursday,39.84944108
+434,,434,434,434,2,North,Online,False,Sunny,21.78907508,Poor,Negative,27,Online Order,Thursday,25.81697982
+435,,435,435,435,2,South,Online,True,Sunny,23.36873574,Good,unknown,22,Phone Order,Thursday,21.75574889
+436,,436,436,436,4,South,Online,True,Sunny,27.50296903,Average,Neutral,19,In Store,Thursday,59.54682587
+437,,437,437,437,1,North,Cash,True,Rainy,32.60664126,Good,Neutral,58,Phone Order,Thursday,6.63339971
+438,,438,438,438,1,South,Cash,False,Rainy,30.51940013,Excellent,Positive,27,Phone Order,Thursday,14.5480797
+439,,439,439,439,2,East,Online,False,Rainy,31.83560906,Average,Neutral,43,In Store,Thursday,24.94708001
+440,,440,440,440,5,North,Credit Card,True,Sunny,25.26463436,Poor,Positive,34,In Store,Thursday,55.50055525
+441,,441,441,441,1,North,Online,False,Sunny,26.06980612,Average,Neutral,28,Online Order,Thursday,19.29530032
+442,,442,442,442,4,South,Online,False,Sunny,3.039,Poor,Neutral,46,Online Order,Thursday,51.352383
+443,,443,443,443,3,South,Online,False,Rainy,22.87809777,Excellent,Negative,41,Online Order,Thursday,24.86028658
+444,,444,444,444,3,North,Credit Card,False,Rainy,20.91824987,Excellent,Positive,39,In Store,Thursday,35.65335657
+445,,445,445,445,3,East,Credit Card,False,Cloudy,28.86374139,Average,Neutral,18,Phone Order,Thursday,56.37243321
+446,,446,446,446,5,South,Credit Card,True,Rainy,34.83825025,Good,Positive,35,Phone Order,Thursday,38.20716035
+447,,447,447,447,2,South,Cash,True,Cloudy,3.039,Average,Negative,32,Online Order,Thursday,16.41871116
+448,,448,448,448,4,West,Credit Card,True,Sunny,20.7002723,Average,Positive,53,Online Order,Thursday,20.78177407
+449,,449,449,449,5,East,Cash,False,Rainy,31.69297523,Excellent,Negative,29,In Store,Thursday,26.0642537
+450,,450,450,450,4,East,Cash,False,Sunny,23.7887901,Poor,unknown,52,Phone Order,Thursday,69.76349762
+451,,451,451,451,4,North,Credit Card,False,Sunny,32.44465708,Average,Positive,38,Online Order,Thursday,63.92735641
+452,,452,452,452,2,East,Credit Card,False,Sunny,30.55905001,Good,unknown,22,In Store,Thursday,20.65123169
+453,,453,453,453,3,North,Credit Card,True,Sunny,34.18510306,Excellent,Neutral,42,Online Order,Thursday,46.42400208
+454,,454,454,454,2,West,Cash,True,Rainy,26.13390854,Average,Neutral,35,In Store,Thursday,21.85617779
+455,,455,455,455,5,East,Online,True,Sunny,29.92954759,Average,Neutral,30,Phone Order,Thursday,96.4672597
+456,,456,456,456,5,South,Credit Card,True,Cloudy,26.97282171,Good,Positive,30,In Store,Friday,97.52895111
+457,,457,457,457,5,West,Credit Card,True,Rainy,29.45883046,Average,Positive,49,Online Order,Friday,54.45953319
+458,,458,458,458,2,North,Credit Card,True,Sunny,26.74398359,Average,Neutral,31,Online Order,Friday,35.62665719
+459,,459,459,459,4,West,Cash,False,Rainy,22.8294837,Average,Positive,23,Phone Order,Friday,66.3853425
+460,,460,460,460,4,North,Cash,False,Cloudy,27.61846124,Average,unknown,49,Phone Order,Friday,38.59999623
+461,,461,461,461,1,West,Online,True,Sunny,3.039,Good,Neutral,43,Online Order,Friday,8.480597434
+462,,462,462,462,5,North,Credit Card,False,Cloudy,32.15905772,Average,Negative,53,Online Order,Friday,59.36759878
+463,,463,463,463,4,East,Cash,True,Sunny,31.03281059,Average,unknown,32,Online Order,Friday,66.88093044
+464,,464,464,464,1,South,Online,True,Cloudy,29.95687436,Average,Positive,26,Phone Order,Friday,19.40251677
+465,,465,465,465,4,North,Credit Card,False,Sunny,21.70080643,Excellent,Positive,33,Online Order,Friday,65.81474413
+466,,466,466,466,5,West,Cash,True,Rainy,30.80924436,Good,Positive,36,Phone Order,Friday,89.14052388
+467,,467,467,467,3,North,Credit Card,True,Sunny,27.50457735,Excellent,Negative,29,Online Order,Friday,42.13789378
+468,,468,468,468,5,North,Credit Card,True,Rainy,3.039,Excellent,unknown,15,In Store,Friday,87.65558731
+469,,469,469,469,2,North,Cash,False,Sunny,33.79806401,Good,unknown,16,In Store,Friday,33.53262574
+470,,470,470,470,4,West,Cash,False,Sunny,20.82734886,Excellent,Neutral,22,Online Order,Friday,42.61913252
+471,,471,471,471,4,South,Cash,False,Cloudy,3.039,Excellent,Positive,36,In Store,Friday,53.11941813
+472,,472,472,472,2,East,Credit Card,False,Cloudy,20.56546086,Excellent,Negative,39,Phone Order,Friday,34.14259366
+473,,473,473,473,2,South,Credit Card,True,Cloudy,25.50754439,Good,Neutral,16,In Store,Friday,11.38170203
+474,,474,474,474,3,North,Online,False,Sunny,28.13449963,Average,Negative,23,In Store,Friday,51.36356771
+475,,475,475,475,4,West,Credit Card,False,Sunny,22.22151198,Poor,Positive,23,Phone Order,Friday,30.67328744
+476,,476,476,476,4,South,Cash,False,Sunny,31.19470719,Poor,Negative,27,In Store,Friday,50.88101703
+477,,477,477,477,3,North,Credit Card,True,Rainy,20.12532056,Good,Negative,20,In Store,Friday,51.37239478
+478,,478,478,478,1,East,Online,False,Rainy,3.039,Poor,Positive,44,Online Order,Friday,8.807316172
+479,,479,479,479,3,East,Online,False,Sunny,28.71195245,Good,Positive,29,Phone Order,Friday,26.06133477
+480,,480,480,480,5,East,Cash,True,Cloudy,30.71581343,Good,Neutral,29,Phone Order,Saturday,55.20732988
+481,,481,481,481,4,North,Cash,True,Cloudy,33.74964654,Poor,Positive,21,Online Order,Saturday,73.67856785
+482,,482,482,482,2,West,Online,True,Cloudy,30.58244978,Excellent,Neutral,25,Online Order,Saturday,10.01328344
+483,,483,483,483,5,South,Online,True,Sunny,30.07668905,Average,Negative,54,In Store,Saturday,92.60373225
+484,,484,484,484,4,East,Online,False,Cloudy,25.9151172,Poor,unknown,52,In Store,Saturday,29.22842148
+485,,485,485,485,3,North,Cash,True,Sunny,20.01926638,Poor,unknown,54,In Store,Saturday,59.55388692
+486,,486,486,486,5,North,Online,False,Rainy,21.80238888,Poor,unknown,16,Online Order,Saturday,96.61352448
+487,,487,487,487,4,South,Online,False,Cloudy,28.01831817,Poor,Positive,53,Phone Order,Saturday,49.68051138
+488,,488,488,488,1,East,Cash,False,Rainy,30.12694829,Good,Negative,24,In Store,Saturday,12.69080372
+489,,489,489,489,1,North,Credit Card,False,Cloudy,26.26172426,Good,Neutral,58,Online Order,Saturday,12.2232401
+490,,490,490,490,2,South,Credit Card,False,Sunny,30.96018517,Average,Negative,31,Phone Order,Saturday,29.06330937
+491,,491,491,491,4,West,Online,True,Sunny,27.82793443,Average,Negative,21,Online Order,Saturday,25.44330213
+492,,492,492,492,1,West,Credit Card,False,Sunny,21.11264293,Poor,Positive,54,In Store,Saturday,5.489269225
+493,,493,493,493,3,West,Credit Card,False,Sunny,22.88024376,Poor,Neutral,53,Online Order,Saturday,17.59663178
+494,,494,494,494,4,East,Credit Card,False,Cloudy,32.59997335,Poor,Negative,18,Online Order,Saturday,46.66192095
+495,,495,495,495,3,South,Credit Card,True,Rainy,30.8736912,Average,Positive,49,Online Order,Saturday,27.39965726
+496,,496,496,496,3,South,Online,False,Sunny,33.42142981,Poor,Negative,50,Online Order,Saturday,42.99178031
+497,,497,497,497,1,North,Credit Card,False,Cloudy,21.76335874,Excellent,Negative,45,Phone Order,Saturday,19.88663434
+498,,498,498,498,4,North,Credit Card,True,Rainy,34.85333802,Average,Positive,39,In Store,Saturday,43.17939038
+499,,499,499,499,5,North,Cash,False,Sunny,23.14110071,Excellent,Positive,55,Phone Order,Saturday,68.03809406
+500,,500,500,500,1,South,Online,False,Rainy,20.17669814,Poor,Neutral,27,Online Order,Saturday,11.23405844
+501,,501,501,501,1,North,Cash,True,Sunny,34.96134409,Good,Negative,32,Online Order,Saturday,17.70907502
+502,,502,502,502,4,South,Cash,False,Rainy,24.21610828,Excellent,Neutral,35,In Store,Saturday,74.13418421
+503,,503,503,503,4,South,Online,False,Rainy,3.039,Average,Positive,15,In Store,Saturday,72.64133673
+504,,504,504,504,3,West,Credit Card,False,Sunny,22.65023471,Excellent,Positive,50,Phone Order,Sunday,58.84675074
+505,,505,505,505,4,North,Cash,False,Cloudy,28.70342798,Average,Negative,22,Phone Order,Sunday,21.65115111
+506,,506,506,506,3,West,Online,False,Rainy,33.5605248,Poor,Neutral,35,In Store,Sunday,52.7917273
+507,,507,507,507,1,East,Credit Card,True,Sunny,24.80271751,Excellent,Neutral,57,Phone Order,Sunday,16.2765826
+508,,508,508,508,2,East,Online,True,Rainy,30.05380964,Good,Negative,35,Online Order,Sunday,16.86083228
+509,,509,509,509,5,East,Cash,True,Rainy,22.81855383,Excellent,Negative,41,Online Order,Sunday,96.724007
+510,,510,510,510,1,South,Credit Card,False,Cloudy,29.37193098,Good,Neutral,33,In Store,Sunday,7.222668923
+511,,511,511,511,4,South,Credit Card,False,Rainy,3.039,Average,Positive,37,Phone Order,Sunday,60.77299563
+512,,512,512,512,5,South,Online,False,Rainy,23.16812388,Poor,Positive,57,Online Order,Sunday,41.86676626
+513,,513,513,513,2,North,Credit Card,True,Sunny,24.69773076,Poor,Negative,49,In Store,Sunday,22.94141946
+514,,514,514,514,2,West,Cash,False,Sunny,22.68261603,Good,Neutral,54,Phone Order,Sunday,31.57479691
+515,,515,515,515,3,South,Cash,False,Cloudy,33.52874162,Average,unknown,56,Online Order,Sunday,40.34960889
+516,,516,516,516,5,West,Cash,False,Rainy,25.95780329,Poor,Neutral,19,Phone Order,Sunday,57.06263735
+517,,517,517,517,3,West,Online,True,Rainy,23.67918957,Average,unknown,55,Phone Order,Sunday,29.68522939
+518,,518,518,518,1,West,Credit Card,True,Rainy,26.72611762,Good,Positive,22,Phone Order,Sunday,17.59489484
+519,,519,519,519,5,North,Credit Card,False,Cloudy,24.8080425,Good,Neutral,25,In Store,Sunday,35.78607627
+520,,520,520,520,1,North,Credit Card,False,Rainy,31.16628881,Excellent,Neutral,30,Online Order,Sunday,11.45154315
+521,,521,521,521,3,East,Cash,False,Sunny,34.56829868,Poor,Negative,53,In Store,Sunday,55.66909073
+522,,522,522,522,5,East,Credit Card,True,Cloudy,26.57050485,Poor,unknown,38,Online Order,Sunday,88.43871628
+523,,523,523,523,3,West,Cash,True,Sunny,32.915501,Excellent,Neutral,35,Online Order,Sunday,33.04237931
+524,,524,524,524,5,East,Credit Card,True,Sunny,28.4879461,Good,Neutral,37,In Store,Sunday,82.23312727
+525,,525,525,525,3,West,Cash,False,Cloudy,22.35853498,Good,unknown,52,In Store,Sunday,52.04223738
+526,,526,526,526,2,North,Credit Card,True,Sunny,30.35934113,Good,Neutral,22,Online Order,Sunday,36.66662272
+527,,527,527,527,3,North,Online,False,Rainy,27.70151746,Good,Negative,21,Online Order,Sunday,39.50275961
+528,,528,528,528,2,North,Online,False,Cloudy,29.75909785,Average,Positive,16,Online Order,Monday,16.13382658
+529,,529,529,529,3,South,Cash,True,Sunny,33.34531119,Poor,Negative,44,Phone Order,Monday,26.48890844
+530,,530,530,530,5,West,Cash,False,Rainy,3.039,Poor,unknown,27,Online Order,Monday,47.17710055
+531,,531,531,531,5,North,Credit Card,True,Rainy,33.51766435,Good,Positive,37,In Store,Monday,69.53518606
+532,,532,532,532,5,West,Credit Card,False,Sunny,31.26003521,Good,Negative,43,In Store,Monday,27.46072181
+533,,533,533,533,4,East,Online,False,Rainy,27.32907389,Good,Neutral,52,In Store,Monday,58.16254813
+534,,534,534,534,1,East,Credit Card,True,Cloudy,29.04833203,Poor,Negative,51,Online Order,Monday,10.46531358
+535,,535,535,535,5,North,Cash,False,Sunny,24.88371699,Poor,Positive,34,Online Order,Monday,47.14313519
+536,,536,536,536,2,West,Cash,False,Rainy,34.7539595,Good,Positive,47,Phone Order,Monday,36.38489712
+537,,537,537,537,5,North,Cash,False,Rainy,30.01026745,Average,Positive,43,Phone Order,Monday,59.50017967
+538,,538,538,538,4,East,Cash,False,Sunny,20.65770279,Excellent,Negative,29,In Store,Monday,25.70318273
+539,,539,539,539,2,North,Cash,False,Sunny,24.89932859,Excellent,Neutral,37,Phone Order,Monday,34.80240304
+540,,540,540,540,4,West,Online,False,Sunny,29.34971651,Excellent,Positive,56,Phone Order,Monday,22.85847545
+541,,541,541,541,2,East,Online,False,Sunny,20.84499917,Poor,Neutral,17,In Store,Monday,31.80247673
+542,,542,542,542,3,South,Cash,False,Cloudy,20.35826287,Poor,Positive,51,Online Order,Monday,49.82577998
+543,,543,543,543,1,East,Credit Card,True,Sunny,26.75036359,Excellent,Neutral,43,Phone Order,Monday,10.28903909
+544,,544,544,544,1,South,Cash,True,Cloudy,24.9903527,Excellent,Neutral,59,Online Order,Monday,17.37181784
+545,,545,545,545,4,North,Online,False,Cloudy,26.57447912,Average,Neutral,22,In Store,Monday,50.93956435
+546,,546,546,546,1,North,Cash,False,Sunny,23.94039965,Poor,unknown,36,In Store,Monday,11.9494048
+547,,547,547,547,4,West,Online,True,Cloudy,3.039,Poor,Negative,43,Phone Order,Monday,22.72419689
+548,,548,548,548,4,South,Online,False,Sunny,30.33715035,Excellent,Negative,16,In Store,Monday,37.40175162
+549,,549,549,549,4,North,Cash,True,Sunny,27.71856674,Average,Negative,55,In Store,Monday,75.86059825
+550,,550,550,550,1,South,Cash,True,Rainy,23.00231317,Average,Neutral,59,In Store,Monday,10.87735945
+551,,551,551,551,4,North,Credit Card,True,Sunny,24.79384139,Excellent,Positive,15,Phone Order,Monday,52.80203123
+552,,552,552,552,1,East,Online,False,Rainy,3.039,Excellent,Neutral,58,Phone Order,Tuesday,12.98032518
+553,,553,553,553,4,North,Credit Card,False,Cloudy,21.08344022,Poor,Positive,34,Phone Order,Tuesday,55.42586539
+554,,554,554,554,5,West,Cash,False,Rainy,22.21179514,Excellent,Neutral,35,In Store,Tuesday,29.59982167
+555,,555,555,555,4,East,Online,True,Cloudy,21.09868406,Good,unknown,51,Online Order,Tuesday,41.73057529
+556,,556,556,556,2,West,Credit Card,True,Sunny,32.18475999,Average,Positive,22,In Store,Tuesday,31.69384822
+557,,557,557,557,4,East,Credit Card,True,Cloudy,3.039,Excellent,Positive,41,Phone Order,Tuesday,32.03361506
+558,,558,558,558,3,South,Credit Card,False,Cloudy,31.29969398,Good,Neutral,49,Online Order,Tuesday,24.16102699
+559,,559,559,559,4,West,Cash,True,Sunny,30.74488015,Average,Negative,20,Online Order,Tuesday,20.6054364
+560,,560,560,560,2,North,Cash,True,Cloudy,30.04078136,Good,Neutral,59,Phone Order,Tuesday,23.1244578
+561,,561,561,561,2,South,Cash,False,Sunny,27.15487873,Good,Neutral,58,Online Order,Tuesday,36.48203142
+562,,562,562,562,1,North,Online,True,Rainy,29.63417245,Excellent,Positive,33,Online Order,Tuesday,5.778514154
+563,,563,563,563,5,East,Cash,True,Sunny,20.57542332,Average,Positive,32,Phone Order,Tuesday,39.33390321
+564,,564,564,564,4,East,Online,False,Sunny,29.32196634,Good,Negative,15,Online Order,Tuesday,38.6050723
+565,,565,565,565,1,North,Credit Card,False,Cloudy,31.66816558,Poor,Negative,39,Online Order,Tuesday,15.97587105
+566,,566,566,566,5,North,Credit Card,True,Rainy,27.50537541,Average,Positive,41,Phone Order,Tuesday,73.04766946
+567,,567,567,567,4,South,Cash,False,Sunny,25.36269993,Poor,unknown,21,Online Order,Tuesday,44.95663427
+568,,568,568,568,3,North,Credit Card,True,Rainy,24.16140102,Excellent,Negative,58,Online Order,Tuesday,49.15810227
+569,,569,569,569,4,West,Cash,False,Rainy,29.64203075,Poor,Positive,56,Online Order,Tuesday,56.5778607
+570,,570,570,570,2,West,Online,True,Cloudy,30.39201798,Average,Neutral,43,Online Order,Tuesday,36.88122399
+571,,571,571,571,2,North,Credit Card,False,Sunny,33.064514,Good,Negative,45,Phone Order,Tuesday,34.54080247
+572,,572,572,572,3,West,Cash,True,Cloudy,25.13501124,Good,Positive,58,In Store,Tuesday,26.37661227
+573,,573,573,573,1,North,Credit Card,False,Sunny,31.54658461,Average,Negative,57,In Store,Tuesday,9.071578665
+574,,574,574,574,5,South,Credit Card,False,Rainy,28.42033736,Good,Negative,50,Online Order,Tuesday,34.40173568
+575,,575,575,575,4,West,Cash,False,Sunny,33.24254736,Poor,Positive,33,Phone Order,Tuesday,40.21788354
+576,,576,576,576,2,West,Credit Card,False,Sunny,27.91718162,Good,unknown,20,Phone Order,Wednesday,39.98631756
+577,,577,577,577,1,North,Credit Card,False,Rainy,27.76444743,Good,Negative,39,Online Order,Wednesday,11.08626753
+578,,578,578,578,3,West,Credit Card,False,Rainy,3.039,Poor,Negative,45,In Store,Wednesday,24.92197956
+579,,579,579,579,2,East,Credit Card,False,Sunny,31.23973033,Poor,Neutral,23,Online Order,Wednesday,32.87448653
+580,,580,580,580,3,South,Online,True,Cloudy,34.47035718,Poor,Neutral,34,Phone Order,Wednesday,39.41119516
+581,,581,581,581,4,South,Credit Card,True,Sunny,21.10345031,Excellent,Negative,24,Phone Order,Wednesday,28.97608697
+582,,582,582,582,5,West,Credit Card,False,Rainy,20.80151904,Poor,Positive,51,In Store,Wednesday,53.55172609
+583,,583,583,583,2,West,Cash,False,Cloudy,34.06325506,Poor,Negative,41,Phone Order,Wednesday,22.43409147
+584,,584,584,584,2,East,Online,True,Rainy,27.94813438,Excellent,Negative,27,Phone Order,Wednesday,32.61489102
+585,,585,585,585,4,East,Cash,True,Rainy,29.22354522,Good,unknown,55,Phone Order,Wednesday,21.24028213
+586,,586,586,586,1,West,Cash,False,Cloudy,27.23635402,Poor,Neutral,16,In Store,Wednesday,9.035294702
+587,,587,587,587,5,West,Cash,True,Rainy,21.40486179,Average,Neutral,35,Phone Order,Wednesday,63.8197226
+588,,588,588,588,2,East,Online,True,Rainy,31.52134068,Poor,Negative,47,Online Order,Wednesday,18.06540227
+589,,589,589,589,5,North,Cash,False,Rainy,31.20836968,Poor,Negative,38,In Store,Wednesday,72.13255356
+590,,590,590,590,2,East,Cash,False,Rainy,24.67554982,Excellent,Positive,58,Online Order,Wednesday,24.45602438
+591,,591,591,591,5,North,Cash,False,Rainy,24.59358868,Average,unknown,56,Online Order,Wednesday,52.12826911
+592,,592,592,592,3,South,Credit Card,True,Rainy,32.56762071,Good,Negative,48,In Store,Wednesday,57.71438821
+593,,593,593,593,2,South,Cash,False,Rainy,21.08535887,Good,Neutral,23,Online Order,Wednesday,28.96478498
+594,,594,594,594,5,East,Online,False,Rainy,33.21657723,Average,Neutral,16,In Store,Wednesday,34.74560292
+595,,595,595,595,1,North,Online,True,Rainy,23.84992535,Poor,Neutral,44,Online Order,Wednesday,13.40137546
+596,,596,596,596,3,East,Credit Card,False,Sunny,28.89477122,Excellent,Neutral,36,In Store,Wednesday,50.13293339
+597,,597,597,597,3,East,Online,True,Sunny,3.039,Average,Neutral,25,Phone Order,Wednesday,46.88203639
+598,,598,598,598,1,North,Online,True,Rainy,30.17183752,Average,Positive,57,Phone Order,Wednesday,7.581338439
+599,,599,599,599,5,East,Credit Card,True,Sunny,26.21644719,Good,Positive,31,Online Order,Wednesday,97.93149993
+600,,600,600,600,4,South,Cash,True,Cloudy,30.34301313,Excellent,Positive,50,Phone Order,Thursday,46.92881874
+601,,601,601,601,1,West,Credit Card,True,Sunny,25.15969454,Average,Neutral,27,In Store,Thursday,7.385375056
+602,,602,602,602,5,West,Cash,True,Rainy,24.15887625,Excellent,Neutral,21,Online Order,Thursday,38.51468156
+603,,603,603,603,1,East,Cash,False,Rainy,34.95024917,Poor,Neutral,30,Phone Order,Thursday,6.473524883
+604,,604,604,604,1,North,Online,False,Sunny,31.26185347,Good,Positive,47,Phone Order,Thursday,17.05277163
+605,,605,605,605,2,North,Credit Card,False,Rainy,29.67079966,Poor,Neutral,59,Online Order,Thursday,13.66091483
+606,,606,606,606,5,South,Online,True,Cloudy,25.32934465,Excellent,Positive,15,Phone Order,Thursday,34.38439429
+607,,607,607,607,4,North,Online,False,Cloudy,20.73741244,Poor,unknown,25,Phone Order,Thursday,71.02829689
+608,,608,608,608,2,North,Cash,True,Rainy,20.46585314,Good,Negative,20,Online Order,Thursday,20.33812253
+609,,609,609,609,1,South,Online,False,Cloudy,28.31271883,Excellent,Positive,34,Phone Order,Thursday,5.462868565
+610,,610,610,610,1,East,Credit Card,True,Cloudy,31.43049082,Average,Negative,49,Phone Order,Thursday,5.778429493
+611,,611,611,611,1,West,Online,False,Sunny,28.06068786,Poor,unknown,58,Phone Order,Thursday,7.132556701
+612,,612,612,612,5,South,Online,True,Cloudy,32.61177608,Good,Neutral,51,Phone Order,Thursday,41.0045011
+613,,613,613,613,5,East,Cash,False,Sunny,20.501398,Average,Neutral,55,Online Order,Thursday,74.88596457
+614,,614,614,614,2,South,Credit Card,True,Rainy,25.50128115,Good,Negative,40,In Store,Thursday,14.7197884
+615,,615,615,615,4,East,Online,False,Sunny,23.55605587,Excellent,Neutral,26,In Store,Thursday,27.13246347
+616,,616,616,616,2,South,Cash,True,Rainy,26.70909452,Excellent,Positive,44,Phone Order,Thursday,32.94157424
+617,,617,617,617,3,East,Online,False,Rainy,21.0856459,Poor,Neutral,42,Phone Order,Thursday,45.19748777
+618,,618,618,618,1,South,Credit Card,False,Rainy,34.31197462,Good,Neutral,41,In Store,Thursday,11.52986332
+619,,619,619,619,1,East,Online,False,Rainy,23.34883102,Good,unknown,56,Phone Order,Thursday,13.23964657
+620,,620,620,620,1,South,Online,True,Rainy,3.039,Good,Negative,33,In Store,Thursday,9.679760305
+621,,621,621,621,2,West,Cash,True,Sunny,26.38839733,Excellent,Negative,19,Online Order,Thursday,24.47501261
+622,,622,622,622,2,West,Online,True,Rainy,3.039,Poor,Neutral,19,Online Order,Thursday,25.20017947
+623,,623,623,623,1,North,Cash,True,Cloudy,3.039,Good,Positive,55,Online Order,Thursday,10.80855907
+624,,624,624,624,2,East,Credit Card,True,Cloudy,33.96249296,Good,Negative,41,Online Order,Friday,37.19716632
+625,,625,625,625,5,South,Online,False,Rainy,20.08023483,Average,Negative,42,Online Order,Friday,26.20463987
+626,,626,626,626,5,East,Credit Card,True,Cloudy,31.22358209,Good,Neutral,40,Online Order,Friday,83.66284473
+627,,627,627,627,2,West,Credit Card,False,Sunny,33.5457598,Poor,Positive,41,In Store,Friday,13.73148494
+628,,628,628,628,1,East,Online,False,Sunny,22.0958085,Average,Negative,56,Phone Order,Friday,16.96321041
+629,,629,629,629,2,South,Cash,True,Rainy,21.44188778,Average,Neutral,35,In Store,Friday,28.47735747
+630,,630,630,630,2,East,Credit Card,False,Rainy,26.36858911,Average,Neutral,15,Online Order,Friday,35.29834273
+631,,631,631,631,2,South,Credit Card,True,Rainy,34.00518359,Excellent,Neutral,42,Phone Order,Friday,12.92542977
+632,,632,632,632,3,West,Online,True,Cloudy,28.1357984,Average,Neutral,29,Phone Order,Friday,40.15412853
+633,,633,633,633,5,West,Online,True,Cloudy,3.039,Good,Negative,31,Online Order,Friday,62.58159102
+634,,634,634,634,4,West,Online,False,Sunny,22.11689177,Excellent,Positive,40,Online Order,Friday,62.37159098
+635,,635,635,635,4,North,Online,True,Cloudy,20.01184267,Excellent,Neutral,34,Online Order,Friday,52.05743311
+636,,636,636,636,3,West,Online,True,Sunny,32.15210136,Excellent,Neutral,39,Online Order,Friday,39.33305552
+637,,637,637,637,2,East,Online,True,Cloudy,21.31361844,Excellent,Negative,27,Online Order,Friday,22.88787831
+638,,638,638,638,3,North,Cash,False,Sunny,29.50774728,Excellent,Neutral,47,Online Order,Friday,28.89754908
+639,,639,639,639,3,West,Credit Card,True,Rainy,3.039,Excellent,Neutral,39,Phone Order,Friday,36.70189626
+640,,640,640,640,1,East,Cash,False,Cloudy,23.1297787,Excellent,Positive,22,Online Order,Friday,6.777385382
+641,,641,641,641,5,East,Cash,False,Sunny,29.97909254,Average,Neutral,19,Online Order,Friday,97.11350042
+642,,642,642,642,4,East,Online,True,Cloudy,21.18047865,Poor,Negative,20,Phone Order,Friday,62.86464582
+643,,643,643,643,2,South,Credit Card,False,Rainy,29.05632716,Good,Positive,37,In Store,Friday,38.5740135
+644,,644,644,644,4,North,Cash,False,Sunny,22.45897581,Good,Negative,44,Online Order,Friday,33.60364294
+645,,645,645,645,4,East,Online,True,Cloudy,31.03930341,Average,Positive,28,Phone Order,Friday,72.76046121
+646,,646,646,646,5,South,Online,True,Cloudy,24.51846942,Average,Positive,37,Phone Order,Friday,85.65924884
+647,,647,647,647,4,West,Credit Card,True,Rainy,26.95086513,Excellent,Neutral,25,In Store,Friday,60.62914475
+648,,648,648,648,4,East,Cash,False,Rainy,28.99145813,Poor,Neutral,45,Online Order,Saturday,57.50175117
+649,,649,649,649,3,South,Cash,True,Sunny,22.56910116,Excellent,Neutral,20,Online Order,Saturday,29.24473494
+650,,650,650,650,5,East,Cash,False,Cloudy,31.12456728,Average,Negative,25,Online Order,Saturday,86.23080887
+651,,651,651,651,1,North,Online,False,Cloudy,24.53960511,Excellent,Neutral,27,Phone Order,Saturday,12.52273192
+652,,652,652,652,2,North,Credit Card,False,Rainy,29.9355779,Good,Neutral,26,Online Order,Saturday,12.12674728
+653,,653,653,653,4,West,Credit Card,False,Rainy,22.37424576,Good,Positive,16,Online Order,Saturday,38.77178965
+654,,654,654,654,2,East,Cash,False,Sunny,30.32176489,Excellent,Neutral,49,Online Order,Saturday,38.05891296
+655,,655,655,655,1,South,Online,True,Cloudy,21.92282109,Poor,Neutral,50,Online Order,Saturday,17.76020391
+656,,656,656,656,2,West,Cash,True,Cloudy,26.38034744,Excellent,Neutral,31,In Store,Saturday,39.45717094
+657,,657,657,657,1,East,Credit Card,False,Sunny,23.70809111,Excellent,Neutral,42,In Store,Saturday,14.41990074
+658,,658,658,658,3,West,Online,False,Sunny,31.22562874,Poor,Positive,42,In Store,Saturday,26.13795329
+659,,659,659,659,4,South,Cash,True,Rainy,23.93052507,Poor,Neutral,36,Online Order,Saturday,29.76890298
+660,,660,660,660,1,West,Cash,True,Rainy,33.2257596,Poor,Positive,52,Online Order,Saturday,7.803716609
+661,,661,661,661,2,West,Online,False,Sunny,33.37730317,Good,Negative,21,Phone Order,Saturday,10.59386975
+662,,662,662,662,4,West,Credit Card,False,Sunny,22.94661973,Excellent,Neutral,29,Phone Order,Saturday,43.44092666
+663,,663,663,663,3,East,Online,True,Cloudy,29.20768918,Average,Neutral,46,Phone Order,Saturday,23.61424562
+664,,664,664,664,4,South,Cash,True,Sunny,21.31576463,Poor,Neutral,25,Online Order,Saturday,44.69932763
+665,,665,665,665,1,North,Cash,False,Sunny,25.87305649,Poor,Positive,38,In Store,Saturday,19.02491648
+666,,666,666,666,3,East,Cash,True,Cloudy,30.69982594,Excellent,Neutral,17,In Store,Saturday,34.37430943
+667,,667,667,667,2,North,Cash,True,Sunny,3.039,Average,Neutral,44,In Store,Saturday,36.33953491
+668,,668,668,668,3,North,Credit Card,False,Rainy,29.37051004,Excellent,unknown,20,Online Order,Saturday,42.2477145
+669,,669,669,669,3,East,Credit Card,False,Rainy,24.23811295,Excellent,unknown,16,In Store,Saturday,26.12091996
+670,,670,670,670,5,East,Cash,False,Cloudy,25.67037424,Poor,Positive,28,Phone Order,Saturday,51.68910694
+671,,671,671,671,3,South,Credit Card,True,Sunny,21.54419217,Poor,Negative,55,Phone Order,Saturday,18.77637911
+672,,672,672,672,3,South,Credit Card,False,Rainy,30.78534231,Good,Positive,32,In Store,Sunday,30.00581671
+673,,673,673,673,4,West,Credit Card,True,Rainy,27.55833195,Average,Neutral,58,Phone Order,Sunday,60.65245673
+674,,674,674,674,2,North,Cash,False,Rainy,30.63148449,Average,Neutral,45,In Store,Sunday,12.16333279
+675,,675,675,675,4,South,Online,False,Rainy,23.73415287,Poor,Negative,27,In Store,Sunday,32.32408451
+676,,676,676,676,4,West,Online,True,Sunny,24.86657343,Poor,Positive,40,Phone Order,Sunday,42.88646248
+677,,677,677,677,1,South,Online,True,Sunny,25.01323006,Poor,Positive,58,Phone Order,Sunday,19.73074306
+678,,678,678,678,4,East,Cash,False,Sunny,20.38613615,Average,unknown,26,Phone Order,Sunday,67.09170938
+679,,679,679,679,5,South,Credit Card,False,Sunny,25.11571809,Good,Negative,32,Phone Order,Sunday,80.01150599
+680,,680,680,680,5,North,Credit Card,True,Rainy,32.0495686,Average,Neutral,23,In Store,Sunday,33.71432174
+681,,681,681,681,1,South,Cash,False,Cloudy,33.45947744,Poor,Negative,35,Phone Order,Sunday,16.7149384
+682,,682,682,682,2,North,Cash,True,Cloudy,27.77327473,Poor,Neutral,54,Phone Order,Sunday,33.55806435
+683,,683,683,683,2,East,Online,True,Rainy,26.83252543,Good,Negative,57,Online Order,Sunday,28.03308087
+684,,684,684,684,4,North,Online,False,Rainy,20.46236928,Excellent,Neutral,38,Phone Order,Sunday,79.42170692
+685,,685,685,685,4,South,Cash,True,Cloudy,33.18806506,Excellent,Positive,48,Phone Order,Sunday,39.51523436
+686,,686,686,686,4,West,Online,True,Cloudy,3.039,Average,Positive,22,In Store,Sunday,76.47634689
+687,,687,687,687,2,East,Credit Card,True,Rainy,34.1712512,Excellent,Positive,58,In Store,Sunday,37.44193345
+688,,688,688,688,3,South,Cash,False,Rainy,27.33824373,Excellent,Negative,47,Online Order,Sunday,15.51662969
+689,,689,689,689,5,East,Cash,True,Sunny,25.1290174,Average,Negative,37,Phone Order,Sunday,58.75873949
+690,,690,690,690,3,East,Credit Card,False,Sunny,33.86327652,Poor,Negative,27,Phone Order,Sunday,58.96969049
+691,,691,691,691,3,South,Credit Card,False,Cloudy,20.3658649,Excellent,Positive,28,Phone Order,Sunday,19.64046131
+692,,692,692,692,2,South,Credit Card,False,Rainy,28.72137342,Poor,Neutral,28,Phone Order,Sunday,26.43354083
+693,,693,693,693,3,West,Online,True,Cloudy,28.23398787,Average,Positive,30,Phone Order,Sunday,59.05308782
+694,,694,694,694,1,East,Cash,True,Sunny,23.28980602,Poor,Positive,52,Phone Order,Sunday,13.33243136
+695,,695,695,695,4,East,Online,False,Sunny,26.43331147,Poor,Neutral,53,Online Order,Sunday,31.38891818
+696,,696,696,696,1,South,Credit Card,False,Cloudy,29.78396009,Average,Neutral,40,Phone Order,Monday,13.73274845
+697,,697,697,697,5,North,Online,True,Sunny,30.90696795,Poor,Neutral,40,Phone Order,Monday,40.33304305
+698,,698,698,698,4,South,Credit Card,False,Rainy,20.01075288,Excellent,Neutral,15,Phone Order,Monday,51.18225577
+699,,699,699,699,3,East,Online,False,Cloudy,3.039,Excellent,Positive,46,Online Order,Monday,18.33189981
+700,,700,700,700,5,South,Online,True,Rainy,22.46788059,Excellent,Negative,29,Phone Order,Monday,70.41120019
+701,,701,701,701,4,West,Credit Card,False,Rainy,23.50370651,Excellent,Positive,35,Online Order,Monday,51.00739635
+702,,702,702,702,3,North,Online,True,Sunny,23.95210169,Poor,Neutral,32,In Store,Monday,48.30726159
+703,,703,703,703,1,South,Cash,True,Rainy,20.56730205,Excellent,Negative,44,Phone Order,Monday,14.46050707
+704,,704,704,704,4,West,Online,False,Cloudy,21.84578185,Poor,Negative,27,Online Order,Monday,52.97637611
+705,,705,705,705,3,East,Online,True,Rainy,34.79524884,Good,Positive,38,In Store,Monday,46.04004822
+706,,706,706,706,1,South,Cash,True,Rainy,24.72825106,Poor,Positive,44,Online Order,Monday,7.159128704
+707,,707,707,707,5,East,Credit Card,True,Rainy,21.72951636,Excellent,Positive,16,Online Order,Monday,69.65197459
+708,,708,708,708,5,West,Cash,False,Rainy,21.60486892,Good,Negative,33,In Store,Monday,37.90829521
+709,,709,709,709,5,East,Online,False,Rainy,30.79189952,Average,Negative,58,Phone Order,Monday,94.41416559
+710,,710,710,710,5,West,Credit Card,False,Sunny,32.81852996,Poor,Negative,39,Phone Order,Monday,30.12505786
+711,,711,711,711,2,West,Online,True,Cloudy,23.85428449,Excellent,Neutral,28,Online Order,Monday,22.91124249
+712,,712,712,712,4,West,Online,True,Sunny,20.31364269,Excellent,Neutral,20,In Store,Monday,61.74784866
+713,,713,713,713,4,South,Cash,False,Cloudy,23.34635028,Excellent,Positive,26,Phone Order,Monday,47.4813327
+714,,714,714,714,2,East,Cash,False,Cloudy,3.039,Average,Negative,34,Online Order,Monday,12.7628576
+715,,715,715,715,3,East,Credit Card,True,Cloudy,21.55092405,Good,Positive,37,In Store,Monday,39.90205573
+716,,716,716,716,3,North,Credit Card,False,Cloudy,3.039,Good,Negative,44,Online Order,Monday,43.8734359
+717,,717,717,717,5,North,Credit Card,False,Cloudy,23.44877556,Excellent,Positive,44,In Store,Monday,77.78442332
+718,,718,718,718,1,North,Online,False,Rainy,27.73918818,Poor,Neutral,52,Phone Order,Monday,10.59889722
+719,,719,719,719,3,North,Cash,False,Sunny,3.039,Excellent,unknown,44,Phone Order,Monday,40.3646987
+720,,720,720,720,1,East,Cash,False,Sunny,34.10805952,Excellent,Neutral,55,Online Order,Tuesday,11.76029712
+721,,721,721,721,4,West,Cash,True,Rainy,33.58915952,Poor,Negative,44,Phone Order,Tuesday,60.32336233
+722,,722,722,722,1,West,Credit Card,False,Cloudy,28.50209158,Excellent,unknown,50,Phone Order,Tuesday,13.75335451
+723,,723,723,723,4,South,Cash,False,Sunny,25.31635988,Average,Negative,48,In Store,Tuesday,51.54537317
+724,,724,724,724,2,West,Cash,True,Rainy,25.71720323,Excellent,Neutral,30,Phone Order,Tuesday,17.48573101
+725,,725,725,725,2,East,Cash,True,Rainy,26.17778425,Average,unknown,38,In Store,Tuesday,10.06055553
+726,,726,726,726,5,East,Credit Card,True,Sunny,30.91368983,Excellent,Positive,28,In Store,Tuesday,38.05612565
+727,,727,727,727,3,East,Cash,True,Sunny,26.77458493,Good,Negative,40,Online Order,Tuesday,20.26797186
+728,,728,728,728,5,South,Credit Card,False,Cloudy,32.8509492,Poor,Neutral,22,In Store,Tuesday,58.68135588
+729,,729,729,729,4,North,Cash,False,Cloudy,34.16142179,Good,Positive,28,Phone Order,Tuesday,56.73548905
+730,,730,730,730,5,West,Cash,False,Sunny,25.0391923,Excellent,Neutral,45,In Store,Tuesday,40.98137565
+731,,731,731,731,1,East,Cash,False,Cloudy,28.41041722,Excellent,Negative,16,In Store,Tuesday,19.08585644
+732,,732,732,732,4,East,Credit Card,True,Rainy,21.42584805,Average,Neutral,18,Online Order,Tuesday,20.40092775
+733,,733,733,733,2,North,Credit Card,True,Cloudy,23.00703572,Excellent,Negative,15,Phone Order,Tuesday,33.16903045
+734,,734,734,734,3,East,Cash,False,Cloudy,26.2019865,Excellent,Positive,34,Phone Order,Tuesday,43.13421463
+735,,735,735,735,4,West,Online,False,Rainy,23.09304074,Excellent,Neutral,28,Phone Order,Tuesday,42.41328806
+736,,736,736,736,4,South,Credit Card,False,Cloudy,33.14840736,Good,Neutral,54,In Store,Tuesday,23.02933666
+737,,737,737,737,1,East,Credit Card,False,Rainy,22.37429384,Average,Negative,39,Phone Order,Tuesday,14.41229858
+738,,738,738,738,3,West,Cash,True,Cloudy,26.83491232,Good,Neutral,39,Phone Order,Tuesday,32.35260808
+739,,739,739,739,2,East,Online,False,Sunny,29.08548861,Average,Neutral,17,In Store,Tuesday,38.08801418
+740,,740,740,740,4,North,Cash,True,Cloudy,30.37795862,Good,Positive,19,Online Order,Tuesday,52.51940449
+741,,741,741,741,4,East,Credit Card,True,Sunny,25.74604055,Excellent,Negative,52,Online Order,Tuesday,76.37909068
+742,,742,742,742,1,East,Credit Card,True,Sunny,33.03648603,Good,Negative,40,In Store,Tuesday,8.307255402
+743,,743,743,743,5,South,Cash,True,Sunny,28.52478727,Good,Positive,54,Online Order,Tuesday,79.42944328
+744,2023-01-02 00:00:00,744,744,744,2,North,Cash,False,Sunny,26.59261671,Average,Positive,52,Online Order,Wednesday,28.51747063
+745,2023-01-02 01:00:00,745,745,745,3,North,Online,False,Sunny,21.00860951,Average,Negative,52,Online Order,Wednesday,48.27337034
+746,2023-01-02 02:00:00,746,746,746,4,South,Online,False,Rainy,26.97034203,Good,Positive,18,Phone Order,Wednesday,32.88007184
+747,2023-01-02 03:00:00,747,747,747,4,East,Credit Card,False,Rainy,32.31103761,Average,Positive,21,Online Order,Wednesday,59.89967097
+748,2023-01-02 04:00:00,748,748,748,2,West,Online,True,Rainy,29.21811527,Average,Positive,44,Phone Order,Wednesday,24.94121179
+749,2023-01-02 05:00:00,749,749,749,5,North,Online,True,Sunny,32.48243681,Average,Negative,44,Online Order,Wednesday,80.71187312
+750,2023-01-02 06:00:00,750,750,750,4,North,Credit Card,True,Cloudy,27.41017506,Poor,Positive,33,Phone Order,Wednesday,39.62267865
+751,2023-01-02 07:00:00,751,751,751,2,East,Credit Card,False,Rainy,21.77692558,Average,Neutral,53,In Store,Wednesday,36.70171076
+752,2023-01-02 08:00:00,752,752,752,1,East,Credit Card,True,Cloudy,3.039,Poor,Neutral,49,In Store,Wednesday,6.264519719
+753,2023-01-02 09:00:00,753,753,753,5,North,Credit Card,True,Cloudy,24.5482932,Poor,Negative,54,Online Order,Wednesday,85.53919891
+754,2023-01-02 10:00:00,754,754,754,3,East,Cash,True,Sunny,30.46985707,Average,Positive,47,Phone Order,Wednesday,53.75938316
+755,2023-01-02 11:00:00,755,755,755,4,West,Credit Card,True,Sunny,31.85389856,Good,Neutral,47,In Store,Wednesday,69.03513868
+756,2023-01-02 12:00:00,756,756,756,2,North,Credit Card,False,Sunny,24.43629252,Average,Negative,28,In Store,Wednesday,25.38179183
+757,2023-01-02 13:00:00,757,757,757,1,West,Credit Card,True,Rainy,27.43480881,Excellent,Neutral,52,In Store,Wednesday,11.5757747
+758,2023-01-02 14:00:00,758,758,758,3,West,Online,True,Sunny,26.31678357,Good,Positive,24,In Store,Wednesday,59.83180289
+759,2023-01-02 15:00:00,759,759,759,2,East,Credit Card,False,Rainy,26.15784177,Poor,Negative,42,Online Order,Wednesday,16.87515854
+760,2023-01-02 16:00:00,760,760,760,2,West,Cash,False,Rainy,23.4702307,Poor,Neutral,28,Phone Order,Wednesday,26.40627898
+761,2023-01-02 17:00:00,761,761,761,3,East,Cash,False,Rainy,3.039,Good,Negative,50,In Store,Wednesday,45.18039864
+762,2023-01-02 18:00:00,762,762,762,1,South,Credit Card,True,Rainy,22.95032837,Good,Neutral,52,Online Order,Wednesday,15.51301454
+763,2023-01-02 19:00:00,763,763,763,1,East,Cash,True,Sunny,20.82998581,Average,Neutral,30,In Store,Wednesday,8.060369986
+764,2023-01-02 20:00:00,764,764,764,5,West,Online,True,Rainy,3.039,Poor,Positive,35,In Store,Wednesday,74.04955693
+765,2023-01-02 21:00:00,765,765,765,4,South,Credit Card,True,Sunny,20.13801346,Excellent,Positive,42,In Store,Wednesday,69.10217399
+766,2023-01-02 22:00:00,766,766,766,3,East,Cash,False,Sunny,29.40887601,Average,Neutral,47,In Store,Wednesday,17.25083596
+767,2023-01-02 23:00:00,767,767,767,3,West,Cash,True,Rainy,24.74563111,Good,unknown,20,Online Order,Wednesday,56.0184582
+768,2023-02-02 00:00:00,768,768,768,3,North,Credit Card,True,Sunny,34.59717067,Poor,Negative,55,Phone Order,Thursday,16.32768248
+769,2023-02-02 01:00:00,769,769,769,1,North,Cash,False,Cloudy,22.90575576,Good,Positive,29,Online Order,Thursday,10.33956549
+770,2023-02-02 02:00:00,770,770,770,4,East,Credit Card,False,Sunny,25.18742855,Good,Neutral,58,Online Order,Thursday,20.94879177
+771,2023-02-02 03:00:00,771,771,771,5,East,Cash,False,Sunny,25.36761738,Good,Positive,17,Online Order,Thursday,30.78588764
+772,2023-02-02 04:00:00,772,772,772,2,North,Online,True,Rainy,20.12677244,Average,Neutral,57,In Store,Thursday,37.33504856
+773,2023-02-02 05:00:00,773,773,773,2,West,Cash,True,Rainy,32.5881193,Excellent,Neutral,49,Phone Order,Thursday,20.64582492
+774,2023-02-02 06:00:00,774,774,774,3,West,Cash,True,Sunny,20.4799169,Excellent,Positive,28,In Store,Thursday,34.11471887
+775,2023-02-02 07:00:00,775,775,775,4,West,Credit Card,True,Rainy,34.10269752,Poor,Negative,16,Online Order,Thursday,32.92066288
+776,2023-02-02 08:00:00,776,776,776,1,East,Cash,True,Cloudy,33.38111527,Good,Positive,43,In Store,Thursday,13.95643655
+777,2023-02-02 09:00:00,777,777,777,4,South,Credit Card,False,Cloudy,28.03282874,Excellent,Neutral,18,Phone Order,Thursday,55.68819288
+778,2023-02-02 10:00:00,778,778,778,4,South,Online,False,Rainy,28.15393362,Good,Positive,40,Phone Order,Thursday,42.33202351
+779,2023-02-02 11:00:00,779,779,779,1,South,Credit Card,True,Sunny,29.80666884,Poor,Negative,26,In Store,Thursday,9.995523077
+780,2023-02-02 12:00:00,780,780,780,3,South,Credit Card,True,Cloudy,25.80575018,Good,Negative,16,Online Order,Thursday,54.82339387
+781,2023-02-02 13:00:00,781,781,781,4,South,Cash,True,Cloudy,29.70833425,Excellent,Neutral,31,In Store,Thursday,42.99705438
+782,2023-02-02 14:00:00,782,782,782,2,East,Online,True,Sunny,20.67152583,Good,Positive,49,Online Order,Thursday,24.80502976
+783,2023-02-02 15:00:00,783,783,783,1,East,Credit Card,True,Rainy,20.81071441,Excellent,Negative,24,Phone Order,Thursday,9.249571436
+784,2023-02-02 16:00:00,784,784,784,5,South,Cash,False,Cloudy,26.85845629,Poor,Positive,36,In Store,Thursday,84.00771275
+785,2023-02-02 17:00:00,785,785,785,3,East,Cash,False,Sunny,28.24433452,Good,Negative,55,Phone Order,Thursday,32.88516706
+786,2023-02-02 18:00:00,786,786,786,1,East,Credit Card,False,Sunny,33.31726461,Excellent,Neutral,57,Online Order,Thursday,12.7041657
+787,2023-02-02 19:00:00,787,787,787,5,South,Cash,True,Cloudy,21.56990951,Poor,Neutral,35,Online Order,Thursday,44.00178775
+788,2023-02-02 20:00:00,788,788,788,5,West,Credit Card,True,Rainy,32.33971891,Good,Positive,29,In Store,Thursday,99.07446943
+789,2023-02-02 21:00:00,789,789,789,4,East,Credit Card,False,Cloudy,23.15071006,Poor,Neutral,49,In Store,Thursday,37.48974446
+790,2023-02-02 22:00:00,790,790,790,4,West,Credit Card,False,Sunny,3.039,Excellent,Negative,35,In Store,Thursday,66.24455185
+791,2023-02-02 23:00:00,791,791,791,4,East,Online,True,Cloudy,24.74903652,Good,Neutral,35,Phone Order,Thursday,45.64973902
+792,2023-03-02 00:00:00,792,792,792,1,East,Credit Card,False,Rainy,26.00232909,Good,Negative,35,Online Order,Friday,8.093261076
+793,2023-03-02 01:00:00,793,793,793,1,South,Cash,False,Sunny,22.25743247,Good,Negative,58,Online Order,Friday,16.99578146
+794,2023-03-02 02:00:00,794,794,794,3,East,Online,True,Rainy,27.55355112,Poor,Neutral,46,Phone Order,Friday,30.01230551
+795,2023-03-02 03:00:00,795,795,795,4,North,Cash,False,Cloudy,32.02463885,Poor,unknown,19,In Store,Friday,71.91160084
+796,2023-03-02 04:00:00,796,796,796,5,North,Online,False,Cloudy,26.62301016,Excellent,Negative,53,In Store,Friday,93.64428887
+797,2023-03-02 05:00:00,797,797,797,2,South,Online,False,Rainy,27.35920364,Average,Positive,23,Phone Order,Friday,35.79471506
+798,2023-03-02 06:00:00,798,798,798,3,West,Online,True,Cloudy,32.73151378,Good,Positive,32,Online Order,Friday,16.57535617
+799,2023-03-02 07:00:00,799,799,799,1,West,Online,False,Rainy,30.59087172,Good,Positive,35,Online Order,Friday,16.81060018
+800,2023-03-02 08:00:00,800,800,800,3,West,Cash,False,Cloudy,27.35681613,Excellent,Neutral,22,Online Order,Friday,33.51027599
+801,2023-03-02 09:00:00,801,801,801,3,North,Credit Card,False,Rainy,23.86543472,Good,Positive,58,Online Order,Friday,54.31753141
+802,2023-03-02 10:00:00,802,802,802,3,West,Cash,True,Rainy,33.2739012,Poor,Negative,48,Phone Order,Friday,43.70794182
+803,2023-03-02 11:00:00,803,803,803,3,West,Credit Card,True,Sunny,28.65530603,Poor,Neutral,24,Online Order,Friday,52.51394104
+804,2023-03-02 12:00:00,804,804,804,2,South,Cash,False,Sunny,23.31721415,Good,Neutral,55,Phone Order,Friday,24.9829531
+805,2023-03-02 13:00:00,805,805,805,4,West,Online,True,Rainy,24.03679629,Good,Neutral,38,In Store,Friday,52.10153028
+806,2023-03-02 14:00:00,806,806,806,5,North,Online,False,Cloudy,32.04699633,Poor,Neutral,54,Phone Order,Friday,35.82907241
+807,2023-03-02 15:00:00,807,807,807,3,North,Credit Card,True,Cloudy,20.66218343,Good,Negative,38,Online Order,Friday,50.27943114
+808,2023-03-02 16:00:00,808,808,808,3,North,Credit Card,True,Cloudy,34.88138281,Poor,Negative,46,In Store,Friday,33.87253253
+809,2023-03-02 17:00:00,809,809,809,3,South,Cash,False,Rainy,21.9552752,Average,Positive,47,Phone Order,Friday,37.50360532
+810,2023-03-02 18:00:00,810,810,810,4,South,Credit Card,False,Rainy,31.94102788,Average,Neutral,52,Phone Order,Friday,67.10586285
+811,2023-03-02 19:00:00,811,811,811,1,East,Cash,False,Rainy,3.039,Good,Positive,58,Phone Order,Friday,13.982681
+812,2023-03-02 20:00:00,812,812,812,1,West,Credit Card,True,Rainy,27.38324275,Good,unknown,48,In Store,Friday,8.016480912
+813,2023-03-02 21:00:00,813,813,813,2,South,Credit Card,False,Sunny,33.20975866,Good,Neutral,25,Phone Order,Friday,27.70697977
+814,2023-03-02 22:00:00,814,814,814,1,North,Credit Card,True,Rainy,26.19366784,Poor,Negative,45,Online Order,Friday,11.11449287
+815,2023-03-02 23:00:00,815,815,815,3,North,Online,True,Cloudy,28.06240631,Average,unknown,32,In Store,Friday,36.12864939
+816,2023-04-02 00:00:00,816,816,816,3,South,Online,False,Sunny,20.73949494,Average,Negative,37,In Store,Saturday,16.27400735
+817,2023-04-02 01:00:00,817,817,817,3,South,Cash,True,Cloudy,20.03521211,Excellent,Neutral,36,Phone Order,Saturday,24.45132073
+818,2023-04-02 02:00:00,818,818,818,2,South,Credit Card,False,Rainy,23.6719981,Excellent,Neutral,57,Online Order,Saturday,18.43114244
+819,2023-04-02 03:00:00,819,819,819,3,East,Cash,True,Sunny,30.20874639,Good,Positive,32,In Store,Saturday,47.08320035
+820,2023-04-02 04:00:00,820,820,820,1,North,Credit Card,False,Rainy,21.8189734,Poor,Neutral,54,Phone Order,Saturday,5.172387099
+821,2023-04-02 05:00:00,821,821,821,4,East,Online,True,Sunny,21.70642938,Good,Negative,55,Online Order,Saturday,44.52663567
+822,2023-04-02 06:00:00,822,822,822,4,East,Online,True,Cloudy,26.16440912,Average,Negative,53,Phone Order,Saturday,75.44161223
+823,2023-04-02 07:00:00,823,823,823,5,West,Credit Card,False,Rainy,29.71755558,Good,Negative,34,Phone Order,Saturday,33.39104624
+824,2023-04-02 08:00:00,824,824,824,1,North,Credit Card,True,Rainy,30.68107988,Good,Negative,27,In Store,Saturday,12.74636582
+825,2023-04-02 09:00:00,825,825,825,3,North,Online,False,Sunny,22.67676011,Average,Positive,59,In Store,Saturday,50.39350721
+826,2023-04-02 10:00:00,826,826,826,4,South,Online,True,Sunny,21.19382221,Average,Negative,15,Phone Order,Saturday,76.55187845
+827,2023-04-02 11:00:00,827,827,827,1,South,Cash,True,Rainy,34.10595551,Average,Positive,18,In Store,Saturday,16.20164959
+828,2023-04-02 12:00:00,828,828,828,4,West,Online,True,Sunny,23.90999574,Average,Negative,38,In Store,Saturday,63.23393292
+829,2023-04-02 13:00:00,829,829,829,3,East,Credit Card,False,Rainy,32.80019746,Excellent,Positive,50,Online Order,Saturday,52.19196406
+830,2023-04-02 14:00:00,830,830,830,4,South,Cash,False,Sunny,32.95237176,Poor,Negative,50,Online Order,Saturday,46.77207326
+831,2023-04-02 15:00:00,831,831,831,5,South,Credit Card,False,Cloudy,31.58783888,Poor,Negative,59,Phone Order,Saturday,85.43833995
+832,2023-04-02 16:00:00,832,832,832,5,North,Cash,False,Sunny,22.5325041,Average,Positive,16,Phone Order,Saturday,25.59733036
+833,2023-04-02 17:00:00,833,833,833,4,North,Credit Card,False,Cloudy,32.32702189,Poor,Neutral,42,Phone Order,Saturday,75.47366332
+834,2023-04-02 18:00:00,834,834,834,1,South,Online,True,Sunny,31.53875839,Poor,Neutral,40,Phone Order,Saturday,11.64959764
+835,2023-04-02 19:00:00,835,835,835,1,North,Credit Card,True,Sunny,28.95084485,Poor,Neutral,37,Online Order,Saturday,13.30070282
+836,2023-04-02 20:00:00,836,836,836,1,West,Cash,False,Rainy,25.05803053,Poor,Positive,29,In Store,Saturday,8.823233734
+837,2023-04-02 21:00:00,837,837,837,4,South,Credit Card,True,Sunny,23.93762906,Average,Neutral,50,Online Order,Saturday,64.55184997
+838,2023-04-02 22:00:00,838,838,838,1,North,Cash,True,Sunny,21.82833818,Good,Neutral,41,Phone Order,Saturday,6.149537097
+839,2023-04-02 23:00:00,839,839,839,3,West,Credit Card,True,Cloudy,27.646356,Good,Positive,20,Phone Order,Saturday,54.26861111
+840,2023-05-02 00:00:00,840,840,840,5,North,Online,True,Sunny,28.77891313,Good,Neutral,49,Online Order,Sunday,87.10876218
+841,2023-05-02 01:00:00,841,841,841,3,North,Online,False,Rainy,25.39008486,Excellent,Neutral,53,Online Order,Sunday,24.72270523
+842,2023-05-02 02:00:00,842,842,842,1,North,Credit Card,True,Cloudy,27.13038602,Poor,Neutral,52,Phone Order,Sunday,17.13986597
+843,2023-05-02 03:00:00,843,843,843,3,South,Credit Card,False,Rainy,25.45271686,Average,Positive,49,In Store,Sunday,50.38609799
+844,2023-05-02 04:00:00,844,844,844,1,East,Credit Card,False,Rainy,29.61509086,Average,Positive,50,Phone Order,Sunday,14.48324897
+845,2023-05-02 05:00:00,845,845,845,4,North,Cash,True,Rainy,33.51888812,Excellent,Neutral,24,Online Order,Sunday,42.41121061
+846,2023-05-02 06:00:00,846,846,846,3,West,Credit Card,False,Rainy,22.45880393,Average,Neutral,44,Phone Order,Sunday,27.21744394
+847,2023-05-02 07:00:00,847,847,847,4,South,Credit Card,True,Cloudy,25.72113215,Good,Positive,55,Phone Order,Sunday,33.90701542
+848,2023-05-02 08:00:00,848,848,848,4,South,Cash,True,Sunny,22.11302906,Excellent,Neutral,52,In Store,Sunday,39.11653777
+849,2023-05-02 09:00:00,849,849,849,2,West,Online,True,Rainy,3.039,Average,Positive,43,Phone Order,Sunday,37.1067533
+850,2023-05-02 10:00:00,850,850,850,1,North,Credit Card,False,Cloudy,3.039,Excellent,Neutral,57,Phone Order,Sunday,6.16461164
+851,2023-05-02 11:00:00,851,851,851,5,East,Credit Card,False,Rainy,33.97869099,Excellent,Positive,53,Phone Order,Sunday,87.16534572
+852,2023-05-02 12:00:00,852,852,852,1,North,Online,False,Sunny,24.18307889,Average,Negative,18,Online Order,Sunday,10.23335113
+853,2023-05-02 13:00:00,853,853,853,5,West,Online,True,Cloudy,34.25316809,Good,Negative,19,Online Order,Sunday,64.1199547
+854,2023-05-02 14:00:00,854,854,854,1,South,Cash,True,Cloudy,20.94894008,Average,Positive,18,In Store,Sunday,16.9172845
+855,2023-05-02 15:00:00,855,855,855,4,East,Credit Card,True,Sunny,29.04520795,Poor,Negative,50,Phone Order,Sunday,73.06259282
+856,2023-05-02 16:00:00,856,856,856,3,South,Credit Card,False,Cloudy,20.85699079,Poor,Neutral,59,Online Order,Sunday,30.5151639
+857,2023-05-02 17:00:00,857,857,857,3,West,Cash,True,Sunny,3.039,Average,Positive,30,In Store,Sunday,35.78295666
+858,2023-05-02 18:00:00,858,858,858,2,North,Online,True,Cloudy,27.94713586,Good,unknown,39,Phone Order,Sunday,22.43548194
+859,2023-05-02 19:00:00,859,859,859,5,East,Cash,False,Cloudy,30.04022526,Poor,Neutral,28,In Store,Sunday,25.99382751
+860,2023-05-02 20:00:00,860,860,860,5,South,Online,False,Sunny,32.47360889,Poor,Neutral,25,In Store,Sunday,47.19571666
+861,2023-05-02 21:00:00,861,861,861,5,South,Cash,False,Sunny,22.25465934,Average,Positive,43,In Store,Sunday,59.43919253
+862,2023-05-02 22:00:00,862,862,862,4,South,Online,True,Cloudy,20.57887343,Average,Neutral,48,In Store,Sunday,44.66561653
+863,2023-05-02 23:00:00,863,863,863,5,North,Cash,True,Cloudy,33.18321719,Average,Positive,36,In Store,Sunday,79.14469206
+864,2023-06-02 00:00:00,864,864,864,3,East,Online,True,Sunny,24.72399841,Excellent,Neutral,28,In Store,Monday,32.31616277
+865,2023-06-02 01:00:00,865,865,865,4,North,Online,False,Sunny,21.93468362,Excellent,Positive,38,In Store,Monday,49.36258694
+866,2023-06-02 02:00:00,866,866,866,1,North,Online,False,Cloudy,27.02691856,Excellent,Neutral,53,Phone Order,Monday,11.44412888
+867,2023-06-02 03:00:00,867,867,867,5,North,Online,False,Cloudy,28.97459114,Average,Neutral,40,Phone Order,Monday,80.54696117
+868,2023-06-02 04:00:00,868,868,868,5,West,Online,False,Cloudy,20.46455905,Good,Negative,57,In Store,Monday,89.72292992
+869,2023-06-02 05:00:00,869,869,869,1,West,Credit Card,True,Sunny,24.12343487,Poor,unknown,50,Phone Order,Monday,12.97833619
+870,2023-06-02 06:00:00,870,870,870,5,West,Online,True,Cloudy,20.49199811,Excellent,Negative,53,In Store,Monday,84.20741456
+871,2023-06-02 07:00:00,871,871,871,1,East,Credit Card,True,Rainy,26.30503084,Good,unknown,30,Phone Order,Monday,9.45180023
+872,2023-06-02 08:00:00,872,872,872,4,North,Online,True,Sunny,33.42650044,Average,Positive,52,Online Order,Monday,52.48217661
+873,2023-06-02 09:00:00,873,873,873,3,North,Credit Card,True,Cloudy,34.73978617,Excellent,Neutral,46,In Store,Monday,30.53534792
+874,2023-06-02 10:00:00,874,874,874,1,West,Credit Card,True,Sunny,29.5557133,Average,Negative,20,Online Order,Monday,11.21301388
+875,2023-06-02 11:00:00,875,875,875,2,North,Cash,True,Rainy,22.42456541,Good,Neutral,48,In Store,Monday,31.97241594
+876,2023-06-02 12:00:00,876,876,876,1,North,Online,True,Sunny,3.039,Excellent,Negative,22,In Store,Monday,18.22493723
+877,2023-06-02 13:00:00,877,877,877,5,South,Cash,False,Cloudy,27.74371735,Excellent,Negative,44,Online Order,Monday,34.11215433
+878,2023-06-02 14:00:00,878,878,878,4,North,Cash,False,Rainy,3.039,Excellent,Positive,41,Online Order,Monday,58.07835539
+879,2023-06-02 15:00:00,879,879,879,4,South,Online,True,Rainy,33.82590004,Excellent,Positive,21,Online Order,Monday,54.92862845
+880,2023-06-02 16:00:00,880,880,880,1,North,Cash,False,Cloudy,3.039,Good,Negative,41,In Store,Monday,6.776225588
+881,2023-06-02 17:00:00,881,881,881,3,East,Online,True,Cloudy,30.97557909,Excellent,Negative,39,Online Order,Monday,24.53524487
+882,2023-06-02 18:00:00,882,882,882,2,West,Cash,True,Cloudy,30.63771056,Poor,Neutral,55,Online Order,Monday,19.33007484
+883,2023-06-02 19:00:00,883,883,883,4,South,Online,False,Sunny,23.00509732,Poor,unknown,29,Phone Order,Monday,30.01586425
+884,2023-06-02 20:00:00,884,884,884,5,West,Online,True,Sunny,23.16510038,Average,Neutral,39,Phone Order,Monday,43.27971119
+885,2023-06-02 21:00:00,885,885,885,5,South,Online,True,Sunny,30.32439498,Excellent,unknown,36,Online Order,Monday,45.07005991
+886,2023-06-02 22:00:00,886,886,886,3,South,Credit Card,True,Cloudy,23.29584125,Poor,unknown,32,Online Order,Monday,30.10532249
+887,2023-06-02 23:00:00,887,887,887,4,South,Cash,True,Cloudy,26.58007545,Poor,unknown,26,Online Order,Monday,64.96342717
+888,2023-07-02 00:00:00,888,888,888,1,East,Credit Card,True,Sunny,31.73002738,Poor,Negative,37,Online Order,Tuesday,13.57868306
+889,2023-07-02 01:00:00,889,889,889,5,North,Cash,True,Rainy,3.039,Good,unknown,59,Phone Order,Tuesday,98.9685004
+890,2023-07-02 02:00:00,890,890,890,3,South,Cash,True,Sunny,26.79892659,Excellent,Neutral,53,In Store,Tuesday,33.66311221
+891,2023-07-02 03:00:00,891,891,891,4,East,Cash,False,Rainy,31.88284907,Good,Neutral,39,Online Order,Tuesday,65.23190443
+892,2023-07-02 04:00:00,892,892,892,4,South,Credit Card,False,Cloudy,32.57932694,Good,Negative,24,Online Order,Tuesday,72.28810528
+893,2023-07-02 05:00:00,893,893,893,4,North,Cash,True,Cloudy,29.82163627,Poor,Negative,44,Phone Order,Tuesday,60.73870958
+894,2023-07-02 06:00:00,894,894,894,4,South,Credit Card,False,Sunny,23.42638778,Poor,Positive,24,Online Order,Tuesday,44.71188443
+895,2023-07-02 07:00:00,895,895,895,4,East,Online,True,Sunny,24.11017671,Average,Positive,48,Online Order,Tuesday,65.21567784
+896,2023-07-02 08:00:00,896,896,896,5,North,Cash,True,Cloudy,3.039,Excellent,Negative,27,Phone Order,Tuesday,40.27503533
+897,2023-07-02 09:00:00,897,897,897,3,East,Cash,True,Sunny,21.75206162,Excellent,Positive,43,Online Order,Tuesday,29.73984743
+898,2023-07-02 10:00:00,898,898,898,4,North,Online,True,Cloudy,24.09739431,Poor,Neutral,52,Online Order,Tuesday,52.80111531
+899,2023-07-02 11:00:00,899,899,899,2,North,Online,False,Cloudy,23.14278836,Poor,Neutral,55,Phone Order,Tuesday,27.26228162
+900,2023-07-02 12:00:00,900,900,900,2,West,Cash,False,Rainy,26.82993125,Excellent,Negative,59,In Store,Tuesday,10.66424426
+901,2023-07-02 13:00:00,901,901,901,3,West,Online,False,Sunny,33.62656322,Average,Neutral,23,Online Order,Tuesday,57.53013849
+902,2023-07-02 14:00:00,902,902,902,1,West,Credit Card,False,Cloudy,21.56720475,Poor,Negative,27,Online Order,Tuesday,15.44940907
+903,2023-07-02 15:00:00,903,903,903,1,North,Credit Card,True,Sunny,30.80401886,Average,Neutral,51,In Store,Tuesday,12.43555625
+904,2023-07-02 16:00:00,904,904,904,1,South,Cash,False,Rainy,30.30924507,Good,unknown,28,Phone Order,Tuesday,18.99690852
+905,2023-07-02 17:00:00,905,905,905,2,East,Credit Card,True,Rainy,21.43631298,Poor,Neutral,51,In Store,Tuesday,23.17286696
+906,2023-07-02 18:00:00,906,906,906,1,East,Credit Card,True,Sunny,33.83858607,Good,Neutral,23,Online Order,Tuesday,19.70653355
+907,2023-07-02 19:00:00,907,907,907,5,East,Cash,False,Sunny,28.52708303,Poor,Positive,22,In Store,Tuesday,63.42135679
+908,2023-07-02 20:00:00,908,908,908,4,West,Online,True,Cloudy,25.45588282,Good,Positive,53,Phone Order,Tuesday,26.8571462
+909,2023-07-02 21:00:00,909,909,909,2,North,Cash,False,Rainy,3.039,Poor,Positive,54,Online Order,Tuesday,32.94402917
+910,2023-07-02 22:00:00,910,910,910,3,West,Credit Card,False,Rainy,23.86048188,Average,Positive,17,Phone Order,Tuesday,45.55039763
+911,2023-07-02 23:00:00,911,911,911,3,South,Cash,False,Rainy,3.039,Average,Positive,54,Phone Order,Tuesday,49.78440246
+912,2023-08-02 00:00:00,912,912,912,4,North,Cash,False,Sunny,20.59566811,Average,Positive,47,In Store,Wednesday,77.08652172
+913,2023-08-02 01:00:00,913,913,913,2,East,Credit Card,False,Cloudy,32.59112056,Good,Negative,46,In Store,Wednesday,33.29467908
+914,2023-08-02 02:00:00,914,914,914,1,West,Credit Card,True,Sunny,26.72256271,Average,Negative,21,Phone Order,Wednesday,14.17004903
+915,2023-08-02 03:00:00,915,915,915,1,West,Cash,False,Sunny,29.55039372,Good,unknown,33,Phone Order,Wednesday,17.85963354
+916,2023-08-02 04:00:00,916,916,916,5,South,Credit Card,False,Sunny,23.3185673,Poor,unknown,48,Online Order,Wednesday,75.49348295
+917,2023-08-02 05:00:00,917,917,917,5,South,Credit Card,True,Cloudy,30.15610569,Good,Positive,28,Phone Order,Wednesday,55.60892926
+918,2023-08-02 06:00:00,918,918,918,1,West,Credit Card,False,Sunny,31.58360414,Poor,unknown,33,Phone Order,Wednesday,18.28429646
+919,2023-08-02 07:00:00,919,919,919,3,South,Credit Card,False,Rainy,27.0981978,Excellent,Neutral,40,In Store,Wednesday,24.98552074
+920,2023-08-02 08:00:00,920,920,920,3,East,Credit Card,True,Rainy,29.26590386,Excellent,Negative,31,Phone Order,Wednesday,47.15885737
+921,2023-08-02 09:00:00,921,921,921,5,South,Credit Card,True,Rainy,26.84488886,Excellent,Negative,42,Phone Order,Wednesday,91.11725912
+922,2023-08-02 10:00:00,922,922,922,4,South,Online,False,Cloudy,33.41137054,Good,Negative,33,In Store,Wednesday,63.87899118
+923,2023-08-02 11:00:00,923,923,923,1,West,Cash,True,Sunny,27.46803771,Excellent,Neutral,41,Online Order,Wednesday,15.45913129
+924,2023-08-02 12:00:00,924,924,924,5,West,Credit Card,False,Cloudy,3.039,Excellent,Positive,33,In Store,Wednesday,81.44787206
+925,2023-08-02 13:00:00,925,925,925,5,North,Cash,True,Sunny,32.02028087,Excellent,unknown,47,In Store,Wednesday,59.87914362
+926,2023-08-02 14:00:00,926,926,926,1,North,Online,False,Rainy,3.039,Poor,Negative,21,Phone Order,Wednesday,18.11256023
+927,2023-08-02 15:00:00,927,927,927,1,West,Credit Card,False,Sunny,23.45126738,Average,Neutral,43,Phone Order,Wednesday,8.051547127
+928,2023-08-02 16:00:00,928,928,928,3,South,Cash,False,Sunny,26.09123199,Good,Positive,57,Online Order,Wednesday,20.73238872
+929,2023-08-02 17:00:00,929,929,929,4,South,Credit Card,True,Sunny,32.39326064,Excellent,Negative,19,Phone Order,Wednesday,37.13052681
+930,2023-08-02 18:00:00,930,930,930,4,North,Credit Card,False,Cloudy,23.41448804,Poor,Neutral,44,Online Order,Wednesday,51.89464381
+931,2023-08-02 19:00:00,931,931,931,1,North,Credit Card,True,Sunny,27.86654519,Average,Positive,57,Online Order,Wednesday,12.65842693
+932,2023-08-02 20:00:00,932,932,932,2,North,Credit Card,False,Sunny,32.09145122,Average,unknown,22,Online Order,Wednesday,34.61796273
+933,2023-08-02 21:00:00,933,933,933,5,East,Credit Card,False,Sunny,25.30216213,Average,Negative,56,Online Order,Wednesday,55.34264923
+934,2023-08-02 22:00:00,934,934,934,5,East,Credit Card,False,Cloudy,29.63314456,Poor,Negative,26,Phone Order,Wednesday,61.32583197
+935,2023-08-02 23:00:00,935,935,935,1,North,Credit Card,False,Cloudy,23.68447361,Excellent,Negative,56,In Store,Wednesday,5.200515249
+936,2023-09-02 00:00:00,936,936,936,2,South,Online,False,Cloudy,21.63919168,Average,Negative,27,In Store,Thursday,22.29217709
+937,2023-09-02 01:00:00,937,937,937,3,North,Online,True,Sunny,31.91576338,Poor,Neutral,40,Phone Order,Thursday,44.14984048
+938,2023-09-02 02:00:00,938,938,938,1,East,Credit Card,True,Rainy,21.48452935,Poor,Neutral,32,Phone Order,Thursday,5.232624959
+939,2023-09-02 03:00:00,939,939,939,1,South,Credit Card,True,Rainy,24.07072093,Good,Negative,56,Online Order,Thursday,9.213229478
+940,2023-09-02 04:00:00,940,940,940,5,East,Online,False,Rainy,32.82664133,Poor,Positive,34,Phone Order,Thursday,40.59672695
+941,2023-09-02 05:00:00,941,941,941,1,South,Online,False,Sunny,3.039,Average,Negative,30,In Store,Thursday,5.629781434
+942,2023-09-02 06:00:00,942,942,942,1,East,Online,True,Rainy,34.59568024,Average,unknown,51,Phone Order,Thursday,12.18890135
+943,2023-09-02 07:00:00,943,943,943,1,South,Credit Card,False,Rainy,34.69601502,Poor,Positive,17,Phone Order,Thursday,7.725849398
+944,2023-09-02 08:00:00,944,944,944,5,South,Cash,False,Rainy,24.02414031,Average,Positive,41,Online Order,Thursday,80.73111547
+945,2023-09-02 09:00:00,945,945,945,3,South,Cash,False,Sunny,20.61467333,Poor,unknown,29,Online Order,Thursday,53.15675477
+946,2023-09-02 10:00:00,946,946,946,3,South,Cash,True,Rainy,30.57594926,Average,Positive,48,Online Order,Thursday,39.55133322
+947,2023-09-02 11:00:00,947,947,947,1,West,Cash,True,Rainy,26.76479754,Good,unknown,59,Online Order,Thursday,19.72561014
+948,2023-09-02 12:00:00,948,948,948,5,East,Credit Card,True,Sunny,21.51129266,Excellent,Neutral,36,In Store,Thursday,58.78589286
+949,2023-09-02 13:00:00,949,949,949,3,East,Cash,True,Cloudy,30.61284228,Good,unknown,54,Phone Order,Thursday,38.10156946
+950,2023-09-02 14:00:00,950,950,950,3,West,Online,True,Rainy,20.46762364,Good,unknown,37,Phone Order,Thursday,59.51479893
+951,2023-09-02 15:00:00,951,951,951,3,South,Online,False,Cloudy,33.05295036,Excellent,Negative,18,Online Order,Thursday,25.41967962
+952,2023-09-02 16:00:00,952,952,952,5,South,Cash,False,Rainy,22.07978794,Average,Positive,55,In Store,Thursday,95.69094548
+953,2023-09-02 17:00:00,953,953,953,5,East,Online,False,Sunny,21.90967818,Excellent,Positive,37,In Store,Thursday,28.21281663
+954,2023-09-02 18:00:00,954,954,954,1,West,Credit Card,False,Cloudy,22.63508447,Poor,Positive,23,Phone Order,Thursday,11.69580335
+955,2023-09-02 19:00:00,955,955,955,4,South,Cash,True,Cloudy,34.40399538,Excellent,Positive,38,Online Order,Thursday,24.20021073
+956,2023-09-02 20:00:00,956,956,956,3,South,Cash,True,Cloudy,30.3975404,Good,Positive,35,Phone Order,Thursday,47.81556343
+957,2023-09-02 21:00:00,957,957,957,4,South,Credit Card,False,Cloudy,32.02057303,Excellent,Neutral,55,Phone Order,Thursday,56.50453615
+958,2023-09-02 22:00:00,958,958,958,5,North,Online,True,Rainy,25.96452479,Average,Positive,30,In Store,Thursday,77.99756976
+959,2023-09-02 23:00:00,959,959,959,5,West,Credit Card,False,Rainy,25.04469091,Good,unknown,39,In Store,Thursday,53.08603
+960,2023-10-02 00:00:00,960,960,960,5,South,Credit Card,False,Cloudy,23.5172601,Poor,Neutral,40,Phone Order,Friday,52.71114505
+961,2023-10-02 01:00:00,961,961,961,4,North,Online,False,Rainy,27.20972042,Average,Neutral,59,Online Order,Friday,22.71915674
+962,2023-10-02 02:00:00,962,962,962,5,West,Credit Card,False,Cloudy,28.277431,Good,Positive,23,Online Order,Friday,51.24587046
+963,2023-10-02 03:00:00,963,963,963,1,South,Online,True,Cloudy,29.47662265,Poor,Positive,29,Phone Order,Friday,18.93932603
+964,2023-10-02 04:00:00,964,964,964,5,East,Online,False,Sunny,23.85677756,Average,Positive,53,Phone Order,Friday,53.44199029
+965,2023-10-02 05:00:00,965,965,965,2,North,Credit Card,True,Cloudy,34.22981121,Poor,unknown,47,Online Order,Friday,34.94103119
+966,2023-10-02 06:00:00,966,966,966,4,North,Online,False,Rainy,22.54637747,Excellent,Negative,15,Online Order,Friday,70.53953028
+967,2023-10-02 07:00:00,967,967,967,2,South,Credit Card,False,Cloudy,34.48479762,Excellent,Positive,19,Online Order,Friday,21.19723469
+968,2023-10-02 08:00:00,968,968,968,5,South,Online,False,Sunny,20.22284184,Poor,Neutral,23,Phone Order,Friday,72.39915103
+969,2023-10-02 09:00:00,969,969,969,1,North,Cash,False,Rainy,27.21688538,Excellent,Positive,58,In Store,Friday,6.430574034
+970,2023-10-02 10:00:00,970,970,970,3,East,Online,True,Sunny,25.00051757,Poor,Neutral,20,Online Order,Friday,19.66553613
+971,2023-10-02 11:00:00,971,971,971,5,East,Online,False,Sunny,26.73685121,Average,unknown,42,Online Order,Friday,28.64932477
+972,2023-10-02 12:00:00,972,972,972,1,West,Credit Card,True,Cloudy,28.55996868,Good,Neutral,59,Online Order,Friday,13.7152264
+973,2023-10-02 13:00:00,973,973,973,4,South,Online,False,Sunny,3.039,Poor,Positive,40,Phone Order,Friday,45.56425866
+974,2023-10-02 14:00:00,974,974,974,2,East,Cash,False,Sunny,26.22270275,Good,Positive,42,In Store,Friday,26.4409707
+975,2023-10-02 15:00:00,975,975,975,2,West,Cash,False,Rainy,30.99085123,Good,Neutral,54,In Store,Friday,25.63219572
+976,2023-10-02 16:00:00,976,976,976,2,East,Online,True,Sunny,30.28814413,Poor,unknown,29,Online Order,Friday,20.50608973
+977,2023-10-02 17:00:00,977,977,977,4,South,Online,False,Cloudy,3.039,Excellent,unknown,20,Phone Order,Friday,60.64840489
+978,2023-10-02 18:00:00,978,978,978,1,West,Cash,False,Cloudy,23.74938472,Average,Negative,41,In Store,Friday,16.37752821
+979,2023-10-02 19:00:00,979,979,979,4,West,Credit Card,False,Cloudy,29.14292765,Good,Neutral,52,Phone Order,Friday,20.87769553
+980,2023-10-02 20:00:00,980,980,980,2,West,Cash,False,Sunny,3.039,Average,Positive,18,In Store,Friday,16.21726899
+981,2023-10-02 21:00:00,981,981,981,5,East,Cash,False,Rainy,25.54606716,Good,Neutral,25,Online Order,Friday,78.49269011
+982,2023-10-02 22:00:00,982,982,982,3,South,Online,True,Cloudy,27.29086313,Poor,Negative,35,Phone Order,Friday,32.39790777
+983,2023-10-02 23:00:00,983,983,983,4,West,Online,True,Sunny,3.039,Excellent,Positive,44,Online Order,Friday,59.74903682
+984,2023-11-02 00:00:00,984,984,984,4,North,Cash,False,Cloudy,22.12766596,Average,Neutral,32,In Store,Saturday,40.81775958
+985,2023-11-02 01:00:00,985,985,985,1,South,Credit Card,False,Cloudy,23.20701816,Good,Neutral,49,In Store,Saturday,10.86132728
+986,2023-11-02 02:00:00,986,986,986,1,North,Cash,True,Rainy,21.5827047,Poor,Negative,17,Online Order,Saturday,7.380183105
+987,2023-11-02 03:00:00,987,987,987,4,North,Cash,False,Cloudy,3.039,Poor,Neutral,26,In Store,Saturday,35.49386118
+988,2023-11-02 04:00:00,988,988,988,2,West,Credit Card,True,Rainy,29.9109109,Good,Positive,41,Online Order,Saturday,28.16235273
+989,2023-11-02 05:00:00,989,989,989,3,West,Cash,False,Sunny,34.25909557,Good,Negative,44,Online Order,Saturday,34.49234001
+990,2023-11-02 06:00:00,990,990,990,1,East,Cash,False,Cloudy,30.9451762,Good,Negative,35,Online Order,Saturday,16.61454024
+991,2023-11-02 07:00:00,991,991,991,2,East,Online,True,Sunny,20.78068758,Excellent,Positive,52,In Store,Saturday,35.57754865
+992,2023-11-02 08:00:00,992,992,992,5,East,Credit Card,False,Sunny,33.26367761,Good,Negative,35,Phone Order,Saturday,65.62348137
+993,2023-11-02 09:00:00,993,993,993,1,South,Online,True,Sunny,32.94012744,Good,Neutral,52,Online Order,Saturday,16.37400938
+994,2023-11-02 10:00:00,994,994,994,2,East,Online,True,Cloudy,26.64980481,Excellent,Neutral,54,Phone Order,Saturday,19.2071354
+995,2023-11-02 11:00:00,995,995,995,2,North,Credit Card,True,Rainy,28.78794576,Poor,Negative,29,In Store,Saturday,22.44913646
+996,2023-11-02 12:00:00,996,996,996,3,East,Credit Card,False,Cloudy,34.64117499,Good,Positive,32,In Store,Saturday,47.07499543
+997,2023-11-02 13:00:00,997,997,997,3,West,Cash,True,Sunny,27.98456546,Average,unknown,43,Phone Order,Saturday,32.37953968
+998,2023-11-02 14:00:00,998,998,998,5,East,Online,True,Rainy,33.57982743,Poor,Positive,52,Online Order,Saturday,69.13787014
+999,2023-11-02 15:00:00,999,999,999,2,South,Credit Card,False,Sunny,21.24558137,Average,Neutral,35,In Store,Saturday,15.56118337
