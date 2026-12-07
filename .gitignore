@@ -1,2 +1,14 @@
 # file to be ignored by git
+# Environment variables and credentials
 .env
+.env.*
+
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
