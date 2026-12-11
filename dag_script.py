@@ -31,6 +31,7 @@ extraction = PythonOperator(
     dag=dag
 )
 
+
 transformation = PythonOperator(
     task_id='transformation',
     python_callable=run_transformation,
