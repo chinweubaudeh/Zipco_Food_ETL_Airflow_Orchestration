@@ -1,8 +1,21 @@
+from pathlib import Path
+
 import pandas as pd
 
 
+MODULE_DIR = Path(__file__).resolve().parent
+PROJECT_ROOT = (
+    MODULE_DIR.parents[1]
+    if MODULE_DIR.name == "dags" and MODULE_DIR.parent.name == "airflow"
+    else MODULE_DIR.parent
+)
+RAW_DATA_DIR = PROJECT_ROOT / "dataset" / "raw"
+CLEAN_DATA_DIR = PROJECT_ROOT / "dataset" / "clean"
+
+
 def run_transformation():
-    data =pd.read_csv(r"Zipco_food_ETL_airflow_orchestration\zipco_transaction.csv")
+    source = RAW_DATA_DIR / "zipco_transaction.csv"
+    data = pd.read_csv(source)
     # Data cleaning and transformation
     # Remove duplicatees
     data.drop_duplicates(inplace=True)
@@ -47,11 +60,12 @@ def run_transformation():
                                     'DeliveryTime_min', 'OrderType', 'DayOfWeek', 'TotalSales']]
 
     # save data as csv files
-    data.to_csv('clean_data.csv', index=False)
-    products.to_csv('products.csv', index=False)
-    customers.to_csv('customers.csv', index=False)
-    staff.to_csv('staff.csv', index=False)
-    transactions.to_csv('transactions.csv', index=False)
+    CLEAN_DATA_DIR.mkdir(parents=True, exist_ok=True)
+    data.to_csv(CLEAN_DATA_DIR / 'clean_data.csv', index=False)
+    products.to_csv(CLEAN_DATA_DIR / 'products.csv', index=False)
+    customers.to_csv(CLEAN_DATA_DIR / 'customers.csv', index=False)
+    staff.to_csv(CLEAN_DATA_DIR / 'staff.csv', index=False)
+    transactions.to_csv(CLEAN_DATA_DIR / 'transactions.csv', index=False)
 
     print('Data cleaning and transformation completed successfully')
     
